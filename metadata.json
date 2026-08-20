@@ -1,0 +1,6 @@
+{
+  "name": "Titik Tani",
+  "description": "Platform Analisis Pasar & Prediksi Harga AI Komoditas Pertanian Jawa Barat",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
