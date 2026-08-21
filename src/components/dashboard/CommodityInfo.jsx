@@ -24,7 +24,7 @@ export default function CommodityInfo({ commodity, lastUpdated }) {
                 </div>
 
                 <div className="text-[11px] sm:text-xs text-slate-400">
-                    Sumber data: Badan Pangan
+                    Sumber data: Dashboard Jabar Harga Pangan Provinsi Jawa Barat
                 </div>
             </div>
 

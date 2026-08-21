@@ -1,0 +1,5416 @@
+{
+  "wilayah": [
+    {
+      "nama": "Kabupaten Bogor",
+      "code": "32.01.01.1001",
+      "province": "Jawa Barat",
+      "city": "Kabupaten Bogor",
+      "district": "Cibinong",
+      "village": "Pondok Rajeg",
+      "latitude": -6.455582228738366,
+      "longitude": 106.82035022695531
+    },
+    {
+      "nama": "Kabupaten Sukabumi",
+      "code": "32.02.01.1001",
+      "province": "Jawa Barat",
+      "city": "Kabupaten Sukabumi",
+      "district": "Palabuhanratu",
+      "village": "Palabuhanratu",
+      "latitude": -6.994085133460741,
+      "longitude": 106.54375556058363
+    },
+    {
+      "nama": "Kabupaten Cianjur",
+      "code": "32.03.01.1006",
+      "province": "Jawa Barat",
+      "city": "Kabupaten Cianjur",
+      "district": "Cianjur",
+      "village": "Pamoyanan",
+      "latitude": -6.820619554354285,
+      "longitude": 107.13238425919691
+    },
+    {
+      "nama": "Kabupaten Bandung",
+      "code": "32.04.05.2001",
+      "province": "Jawa Barat",
+      "city": "Kabupaten Bandung",
+      "district": "Cileunyi",
+      "village": "Cileunyi Kulon",
+      "latitude": -6.937508835829169,
+      "longitude": 107.74247608929791
+    },
+    {
+      "nama": "Kabupaten Garut",
+      "code": "32.05.01.1001",
+      "province": "Jawa Barat",
+      "city": "Kabupaten Garut",
+      "district": "Garut Kota",
+      "village": "Kota Kulon",
+      "latitude": -7.227994458042507,
+      "longitude": 107.9084990415618
+    },
+    {
+      "nama": "Kabupaten Tasikmalaya",
+      "code": "32.06.01.2001",
+      "province": "Jawa Barat",
+      "city": "Kabupaten Tasikmalaya",
+      "district": "Cipatujah",
+      "village": "Ciheras",
+      "latitude": -7.725508836489428,
+      "longitude": 107.95147921562729
+    },
+    {
+      "nama": "Kabupaten Ciamis",
+      "code": "32.07.01.1001",
+      "province": "Jawa Barat",
+      "city": "Kabupaten Ciamis",
+      "district": "Ciamis",
+      "village": "Ciamis",
+      "latitude": -7.3310757876411925,
+      "longitude": 108.35328734248871
+    },
+    {
+      "nama": "Kabupaten Kuningan",
+      "code": "32.08.01.2001",
+      "province": "Jawa Barat",
+      "city": "Kabupaten Kuningan",
+      "district": "Kadugede",
+      "village": "Sindangjawa",
+      "latitude": -7.0247170645901145,
+      "longitude": 108.45688219445908
+    },
+    {
+      "nama": "Kabupaten Cirebon",
+      "code": "32.09.01.2008",
+      "province": "Jawa Barat",
+      "city": "Kabupaten Cirebon",
+      "district": "Waled",
+      "village": "Waled Desa",
+      "latitude": -6.9258339016571,
+      "longitude": 108.70392288770857
+    },
+    {
+      "nama": "Kabupaten Majalengka",
+      "code": "32.10.01.2001",
+      "province": "Jawa Barat",
+      "city": "Kabupaten Majalengka",
+      "district": "Lemahsugih",
+      "village": "Cipasung",
+      "latitude": -7.052136432944094,
+      "longitude": 108.16598180444342
+    },
+    {
+      "nama": "Kabupaten Sumedang",
+      "code": "32.11.01.2001",
+      "province": "Jawa Barat",
+      "city": "Kabupaten Sumedang",
+      "district": "Wado",
+      "village": "Cimungkal",
+      "latitude": -6.997015057338766,
+      "longitude": 108.15207962420857
+    },
+    {
+      "nama": "Kabupaten Indramayu",
+      "code": "32.12.01.2007",
+      "province": "Jawa Barat",
+      "city": "Kabupaten Indramayu",
+      "district": "Haurgeulis",
+      "village": "Haurkolot",
+      "latitude": -6.476622432893337,
+      "longitude": 107.95540853383828
+    },
+    {
+      "nama": "Kabupaten Subang",
+      "code": "32.13.01.2003",
+      "province": "Jawa Barat",
+      "city": "Kabupaten Subang",
+      "district": "Sagalaherang",
+      "village": "Sukamandi",
+      "latitude": -6.6994525211372595,
+      "longitude": 107.62715539670053
+    },
+    {
+      "nama": "Kabupaten Purwakarta",
+      "code": "32.14.01.1001",
+      "province": "Jawa Barat",
+      "city": "Kabupaten Purwakarta",
+      "district": "Purwakarta",
+      "village": "Nagri Kidul",
+      "latitude": -6.55935952160182,
+      "longitude": 107.45605939462529
+    },
+    {
+      "nama": "Kabupaten Karawang",
+      "code": "32.15.01.1001",
+      "province": "Jawa Barat",
+      "city": "Kabupaten Karawang",
+      "district": "Karawang Barat",
+      "village": "Karawang Kulon",
+      "latitude": -6.309360890168972,
+      "longitude": 107.2869740498498
+    },
+    {
+      "nama": "Kabupaten Bekasi",
+      "code": "32.16.01.2001",
+      "province": "Jawa Barat",
+      "city": "Kabupaten Bekasi",
+      "district": "Tarumajaya",
+      "village": "Sagara Makmur",
+      "latitude": -6.108996721755637,
+      "longitude": 106.97893990635228
+    },
+    {
+      "nama": "Kabupaten Bandung Barat",
+      "code": "32.17.01.2001",
+      "province": "Jawa Barat",
+      "city": "Kabupaten Bandung Barat",
+      "district": "Lembang",
+      "village": "Pagerwangi",
+      "latitude": -6.842380482204274,
+      "longitude": 107.62249588948535
+    },
+    {
+      "nama": "Kabupaten Pangandaran",
+      "code": "32.18.01.2001",
+      "province": "Jawa Barat",
+      "city": "Kabupaten Pangandaran",
+      "district": "Parigi",
+      "village": "Parigi",
+      "latitude": -7.694763749485667,
+      "longitude": 108.49247283980003
+    },
+    {
+      "nama": "Kota Bogor",
+      "code": "32.71.01.1001",
+      "province": "Jawa Barat",
+      "city": "Kota Bogor",
+      "district": "Bogor Selatan",
+      "village": "Batu Tulis",
+      "latitude": -6.622242423093023,
+      "longitude": 106.80817550307137
+    },
+    {
+      "nama": "Kota Sukabumi",
+      "code": "32.72.01.1001",
+      "province": "Jawa Barat",
+      "city": "Kota Sukabumi",
+      "district": "Gunungpuyuh",
+      "village": "Gunung Puyuh",
+      "latitude": -6.913293256832276,
+      "longitude": 106.9161227313019
+    },
+    {
+      "nama": "Kota Bandung",
+      "code": "32.73.01.1001",
+      "province": "Jawa Barat",
+      "city": "Kota Bandung",
+      "district": "Sukasari",
+      "village": "Sukarasa",
+      "latitude": -6.87506211544113,
+      "longitude": 107.58554426223903
+    },
+    {
+      "nama": "Kota Cirebon",
+      "code": "32.74.01.1001",
+      "province": "Jawa Barat",
+      "city": "Kota Cirebon",
+      "district": "Kejaksan",
+      "village": "Kejaksan",
+      "latitude": -6.7128427757418905,
+      "longitude": 108.55850336892482
+    },
+    {
+      "nama": "Kota Bekasi",
+      "code": "32.75.01.1001",
+      "province": "Jawa Barat",
+      "city": "Kota Bekasi",
+      "district": "Bekasi Timur",
+      "village": "Bekasijaya",
+      "latitude": -6.230647000352892,
+      "longitude": 107.01642143139317
+    },
+    {
+      "nama": "Kota Depok",
+      "code": "32.76.01.1006",
+      "province": "Jawa Barat",
+      "city": "Kota Depok",
+      "district": "Pancoran Mas",
+      "village": "Depok",
+      "latitude": -6.399667903157437,
+      "longitude": 106.82217349504074
+    },
+    {
+      "nama": "Kota Cimahi",
+      "code": "32.77.01.1001",
+      "province": "Jawa Barat",
+      "city": "Kota Cimahi",
+      "district": "Cimahi Selatan",
+      "village": "Melong",
+      "latitude": -6.921924692060852,
+      "longitude": 107.55713638422596
+    },
+    {
+      "nama": "Kota Tasikmalaya",
+      "code": "32.78.01.1001",
+      "province": "Jawa Barat",
+      "city": "Kota Tasikmalaya",
+      "district": "Cihideung",
+      "village": "Yudanagara",
+      "latitude": -7.329478585835663,
+      "longitude": 108.21910431495004
+    },
+    {
+      "nama": "Kota Banjar",
+      "code": "32.79.01.1001",
+      "province": "Jawa Barat",
+      "city": "Kota Banjar",
+      "district": "Banjar",
+      "village": "Banjar",
+      "latitude": -7.372205134627936,
+      "longitude": 108.52461167766829
+    }
+  ],
+  "jumlah_wilayah": 27,
+  "forecast": [
+    {
+      "wilayah": "Kabupaten Bogor",
+      "code": "32.01.01.1001",
+      "district": "Cibinong",
+      "village": "Pondok Rajeg",
+      "forecast": [
+        {
+          "tanggal": "2026-08-21 16:00:00",
+          "suhu": 31,
+          "kelembapan": 52,
+          "cuaca": "Cerah",
+          "hujan": 0.6,
+          "angin": 8.3,
+          "awan": 40
+        },
+        {
+          "tanggal": "2026-08-21 19:00:00",
+          "suhu": 27,
+          "kelembapan": 67,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 13.3,
+          "awan": 18
+        },
+        {
+          "tanggal": "2026-08-21 22:00:00",
+          "suhu": 25,
+          "kelembapan": 78,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 2.1,
+          "awan": 5
+        },
+        {
+          "tanggal": "2026-08-22 01:00:00",
+          "suhu": 24,
+          "kelembapan": 83,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 2.4,
+          "awan": 3
+        },
+        {
+          "tanggal": "2026-08-22 04:00:00",
+          "suhu": 24,
+          "kelembapan": 85,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 2.5,
+          "awan": 11
+        },
+        {
+          "tanggal": "2026-08-22 07:00:00",
+          "suhu": 27,
+          "kelembapan": 69,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 2.7,
+          "awan": 1
+        },
+        {
+          "tanggal": "2026-08-22 10:00:00",
+          "suhu": 32,
+          "kelembapan": 48,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 4.5,
+          "awan": 11
+        },
+        {
+          "tanggal": "2026-08-22 13:00:00",
+          "suhu": 34,
+          "kelembapan": 38,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7.7,
+          "awan": 4
+        },
+        {
+          "tanggal": "2026-08-22 16:00:00",
+          "suhu": 32,
+          "kelembapan": 48,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 4.3,
+          "awan": 49
+        },
+        {
+          "tanggal": "2026-08-22 19:00:00",
+          "suhu": 28,
+          "kelembapan": 67,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 0.8,
+          "awan": 55
+        },
+        {
+          "tanggal": "2026-08-22 22:00:00",
+          "suhu": 26,
+          "kelembapan": 77,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 2.6,
+          "awan": 20
+        },
+        {
+          "tanggal": "2026-08-23 01:00:00",
+          "suhu": 24,
+          "kelembapan": 87,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 1,
+          "awan": 56
+        },
+        {
+          "tanggal": "2026-08-23 04:00:00",
+          "suhu": 23,
+          "kelembapan": 90,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 2.1,
+          "awan": 25
+        },
+        {
+          "tanggal": "2026-08-23 07:00:00",
+          "suhu": 27,
+          "kelembapan": 73,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 3.4,
+          "awan": 85
+        },
+        {
+          "tanggal": "2026-08-23 10:00:00",
+          "suhu": 32,
+          "kelembapan": 49,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 3.1,
+          "awan": 91
+        },
+        {
+          "tanggal": "2026-08-23 13:00:00",
+          "suhu": 35,
+          "kelembapan": 36,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 3.1,
+          "awan": 100
+        },
+        {
+          "tanggal": "2026-08-23 16:00:00",
+          "suhu": 31,
+          "kelembapan": 54,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 6.2,
+          "awan": 87
+        },
+        {
+          "tanggal": "2026-08-23 19:00:00",
+          "suhu": 28,
+          "kelembapan": 72,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 6.2,
+          "awan": 88
+        },
+        {
+          "tanggal": "2026-08-23 22:00:00",
+          "suhu": 27,
+          "kelembapan": 79,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 3,
+          "awan": 71
+        }
+      ]
+    },
+    {
+      "wilayah": "Kabupaten Sukabumi",
+      "code": "32.02.01.1001",
+      "district": "Palabuhanratu",
+      "village": "Palabuhanratu",
+      "forecast": [
+        {
+          "tanggal": "2026-08-21 15:00:00",
+          "suhu": 30,
+          "kelembapan": 64,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 9.6,
+          "awan": 21
+        },
+        {
+          "tanggal": "2026-08-21 18:00:00",
+          "suhu": 27,
+          "kelembapan": 78,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 5.4,
+          "awan": 27
+        },
+        {
+          "tanggal": "2026-08-21 21:00:00",
+          "suhu": 26,
+          "kelembapan": 79,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7.2,
+          "awan": 54
+        },
+        {
+          "tanggal": "2026-08-22 00:00:00",
+          "suhu": 25,
+          "kelembapan": 86,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 3.9,
+          "awan": 28
+        },
+        {
+          "tanggal": "2026-08-22 03:00:00",
+          "suhu": 25,
+          "kelembapan": 84,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 6.2,
+          "awan": 32
+        },
+        {
+          "tanggal": "2026-08-22 06:00:00",
+          "suhu": 25,
+          "kelembapan": 81,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7.8,
+          "awan": 8
+        },
+        {
+          "tanggal": "2026-08-22 09:00:00",
+          "suhu": 29,
+          "kelembapan": 57,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 6.6,
+          "awan": 4
+        },
+        {
+          "tanggal": "2026-08-22 12:00:00",
+          "suhu": 31,
+          "kelembapan": 53,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 4.6,
+          "awan": 17
+        },
+        {
+          "tanggal": "2026-08-22 15:00:00",
+          "suhu": 30,
+          "kelembapan": 60,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 8.8,
+          "awan": 24
+        },
+        {
+          "tanggal": "2026-08-22 18:00:00",
+          "suhu": 27,
+          "kelembapan": 81,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 6.9,
+          "awan": 20
+        },
+        {
+          "tanggal": "2026-08-22 21:00:00",
+          "suhu": 26,
+          "kelembapan": 80,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7.2,
+          "awan": 27
+        },
+        {
+          "tanggal": "2026-08-23 00:00:00",
+          "suhu": 25,
+          "kelembapan": 84,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 6.2,
+          "awan": 28
+        },
+        {
+          "tanggal": "2026-08-23 03:00:00",
+          "suhu": 24,
+          "kelembapan": 85,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 4.7,
+          "awan": 12
+        },
+        {
+          "tanggal": "2026-08-23 06:00:00",
+          "suhu": 24,
+          "kelembapan": 85,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7.5,
+          "awan": 53
+        },
+        {
+          "tanggal": "2026-08-23 09:00:00",
+          "suhu": 29,
+          "kelembapan": 61,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 7.5,
+          "awan": 61
+        },
+        {
+          "tanggal": "2026-08-23 12:00:00",
+          "suhu": 30,
+          "kelembapan": 57,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 9.9,
+          "awan": 85
+        },
+        {
+          "tanggal": "2026-08-23 15:00:00",
+          "suhu": 30,
+          "kelembapan": 63,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 9.9,
+          "awan": 93
+        },
+        {
+          "tanggal": "2026-08-23 18:00:00",
+          "suhu": 26,
+          "kelembapan": 77,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 8.1,
+          "awan": 98
+        },
+        {
+          "tanggal": "2026-08-23 21:00:00",
+          "suhu": 26,
+          "kelembapan": 77,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 8.1,
+          "awan": 87
+        }
+      ]
+    },
+    {
+      "wilayah": "Kabupaten Cianjur",
+      "code": "32.03.01.1006",
+      "district": "Cianjur",
+      "village": "Pamoyanan",
+      "forecast": [
+        {
+          "tanggal": "2026-08-21 16:00:00",
+          "suhu": 27,
+          "kelembapan": 59,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 6.8,
+          "awan": 13
+        },
+        {
+          "tanggal": "2026-08-21 19:00:00",
+          "suhu": 22,
+          "kelembapan": 85,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 4.4,
+          "awan": 14
+        },
+        {
+          "tanggal": "2026-08-21 22:00:00",
+          "suhu": 20,
+          "kelembapan": 89,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 0.8,
+          "awan": 17
+        },
+        {
+          "tanggal": "2026-08-22 01:00:00",
+          "suhu": 20,
+          "kelembapan": 90,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 5.2,
+          "awan": 43
+        },
+        {
+          "tanggal": "2026-08-22 04:00:00",
+          "suhu": 19,
+          "kelembapan": 93,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 2.6,
+          "awan": 43
+        },
+        {
+          "tanggal": "2026-08-22 07:00:00",
+          "suhu": 23,
+          "kelembapan": 75,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 4.8,
+          "awan": 2
+        },
+        {
+          "tanggal": "2026-08-22 10:00:00",
+          "suhu": 28,
+          "kelembapan": 51,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 5.9,
+          "awan": 1
+        },
+        {
+          "tanggal": "2026-08-22 13:00:00",
+          "suhu": 30,
+          "kelembapan": 46,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 9.7,
+          "awan": 7
+        },
+        {
+          "tanggal": "2026-08-22 16:00:00",
+          "suhu": 27,
+          "kelembapan": 57,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 9.3,
+          "awan": 17
+        },
+        {
+          "tanggal": "2026-08-22 19:00:00",
+          "suhu": 22,
+          "kelembapan": 83,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 2.6,
+          "awan": 37
+        },
+        {
+          "tanggal": "2026-08-22 22:00:00",
+          "suhu": 21,
+          "kelembapan": 88,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 0.5,
+          "awan": 14
+        },
+        {
+          "tanggal": "2026-08-23 01:00:00",
+          "suhu": 20,
+          "kelembapan": 94,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 4.2,
+          "awan": 50
+        },
+        {
+          "tanggal": "2026-08-23 04:00:00",
+          "suhu": 19,
+          "kelembapan": 94,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 5.6,
+          "awan": 41
+        },
+        {
+          "tanggal": "2026-08-23 07:00:00",
+          "suhu": 23,
+          "kelembapan": 78,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 2.5,
+          "awan": 89
+        },
+        {
+          "tanggal": "2026-08-23 10:00:00",
+          "suhu": 28,
+          "kelembapan": 57,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 10.4,
+          "awan": 80
+        },
+        {
+          "tanggal": "2026-08-23 13:00:00",
+          "suhu": 30,
+          "kelembapan": 46,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 10.4,
+          "awan": 82
+        },
+        {
+          "tanggal": "2026-08-23 16:00:00",
+          "suhu": 28,
+          "kelembapan": 56,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 4.4,
+          "awan": 79
+        },
+        {
+          "tanggal": "2026-08-23 19:00:00",
+          "suhu": 22,
+          "kelembapan": 87,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 4.4,
+          "awan": 82
+        },
+        {
+          "tanggal": "2026-08-23 22:00:00",
+          "suhu": 22,
+          "kelembapan": 93,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 3.9,
+          "awan": 92
+        }
+      ]
+    },
+    {
+      "wilayah": "Kabupaten Bandung",
+      "code": "32.04.05.2001",
+      "district": "Cileunyi",
+      "village": "Cileunyi Kulon",
+      "forecast": [
+        {
+          "tanggal": "2026-08-21 15:00:00",
+          "suhu": 28,
+          "kelembapan": 47,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 12.6,
+          "awan": 28
+        },
+        {
+          "tanggal": "2026-08-21 18:00:00",
+          "suhu": 23,
+          "kelembapan": 67,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 5.1,
+          "awan": 10
+        },
+        {
+          "tanggal": "2026-08-21 21:00:00",
+          "suhu": 21,
+          "kelembapan": 77,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 3.5,
+          "awan": 4
+        },
+        {
+          "tanggal": "2026-08-22 00:00:00",
+          "suhu": 19,
+          "kelembapan": 92,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 3.6,
+          "awan": 12
+        },
+        {
+          "tanggal": "2026-08-22 03:00:00",
+          "suhu": 17,
+          "kelembapan": 98,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 6.2,
+          "awan": 81
+        },
+        {
+          "tanggal": "2026-08-22 06:00:00",
+          "suhu": 18,
+          "kelembapan": 94,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 4.4,
+          "awan": 78
+        },
+        {
+          "tanggal": "2026-08-22 09:00:00",
+          "suhu": 26,
+          "kelembapan": 49,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 6.1,
+          "awan": 3
+        },
+        {
+          "tanggal": "2026-08-22 12:00:00",
+          "suhu": 30,
+          "kelembapan": 38,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 9.2,
+          "awan": 11
+        },
+        {
+          "tanggal": "2026-08-22 15:00:00",
+          "suhu": 28,
+          "kelembapan": 43,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 10.9,
+          "awan": 35
+        },
+        {
+          "tanggal": "2026-08-22 18:00:00",
+          "suhu": 24,
+          "kelembapan": 66,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7.3,
+          "awan": 26
+        },
+        {
+          "tanggal": "2026-08-22 21:00:00",
+          "suhu": 21,
+          "kelembapan": 80,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 2.4,
+          "awan": 4
+        },
+        {
+          "tanggal": "2026-08-23 00:00:00",
+          "suhu": 19,
+          "kelembapan": 90,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 3.7,
+          "awan": 17
+        },
+        {
+          "tanggal": "2026-08-23 03:00:00",
+          "suhu": 18,
+          "kelembapan": 99,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 4.3,
+          "awan": 98
+        },
+        {
+          "tanggal": "2026-08-23 06:00:00",
+          "suhu": 19,
+          "kelembapan": 93,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 4.5,
+          "awan": 94
+        },
+        {
+          "tanggal": "2026-08-23 09:00:00",
+          "suhu": 27,
+          "kelembapan": 50,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 4.5,
+          "awan": 75
+        },
+        {
+          "tanggal": "2026-08-23 12:00:00",
+          "suhu": 30,
+          "kelembapan": 38,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 9.4,
+          "awan": 61
+        },
+        {
+          "tanggal": "2026-08-23 15:00:00",
+          "suhu": 29,
+          "kelembapan": 43,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 9.4,
+          "awan": 88
+        },
+        {
+          "tanggal": "2026-08-23 18:00:00",
+          "suhu": 24,
+          "kelembapan": 60,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 8.4,
+          "awan": 44
+        },
+        {
+          "tanggal": "2026-08-23 21:00:00",
+          "suhu": 22,
+          "kelembapan": 82,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 8.4,
+          "awan": 62
+        }
+      ]
+    },
+    {
+      "wilayah": "Kabupaten Garut",
+      "code": "32.05.01.1001",
+      "district": "Garut Kota",
+      "village": "Kota Kulon",
+      "forecast": [
+        {
+          "tanggal": "2026-08-21 16:00:00",
+          "suhu": 24,
+          "kelembapan": 59,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 8.3,
+          "awan": 38
+        },
+        {
+          "tanggal": "2026-08-21 19:00:00",
+          "suhu": 20,
+          "kelembapan": 91,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 4.9,
+          "awan": 66
+        },
+        {
+          "tanggal": "2026-08-21 22:00:00",
+          "suhu": 20,
+          "kelembapan": 92,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 4.5,
+          "awan": 28
+        },
+        {
+          "tanggal": "2026-08-22 01:00:00",
+          "suhu": 18,
+          "kelembapan": 98,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 5.8,
+          "awan": 80
+        },
+        {
+          "tanggal": "2026-08-22 04:00:00",
+          "suhu": 18,
+          "kelembapan": 94,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 5.4,
+          "awan": 38
+        },
+        {
+          "tanggal": "2026-08-22 07:00:00",
+          "suhu": 20,
+          "kelembapan": 78,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 6.4,
+          "awan": 61
+        },
+        {
+          "tanggal": "2026-08-22 10:00:00",
+          "suhu": 26,
+          "kelembapan": 52,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 5.6,
+          "awan": 11
+        },
+        {
+          "tanggal": "2026-08-22 13:00:00",
+          "suhu": 28,
+          "kelembapan": 48,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 9.3,
+          "awan": 16
+        },
+        {
+          "tanggal": "2026-08-22 16:00:00",
+          "suhu": 24,
+          "kelembapan": 62,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7.8,
+          "awan": 36
+        },
+        {
+          "tanggal": "2026-08-22 19:00:00",
+          "suhu": 20,
+          "kelembapan": 91,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 6.8,
+          "awan": 38
+        },
+        {
+          "tanggal": "2026-08-22 22:00:00",
+          "suhu": 20,
+          "kelembapan": 95,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 5.3,
+          "awan": 98
+        },
+        {
+          "tanggal": "2026-08-23 01:00:00",
+          "suhu": 19,
+          "kelembapan": 95,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 5.3,
+          "awan": 99
+        },
+        {
+          "tanggal": "2026-08-23 04:00:00",
+          "suhu": 19,
+          "kelembapan": 95,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 5,
+          "awan": 90
+        },
+        {
+          "tanggal": "2026-08-23 07:00:00",
+          "suhu": 20,
+          "kelembapan": 83,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 5.1,
+          "awan": 92
+        },
+        {
+          "tanggal": "2026-08-23 10:00:00",
+          "suhu": 26,
+          "kelembapan": 52,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7,
+          "awan": 57
+        },
+        {
+          "tanggal": "2026-08-23 13:00:00",
+          "suhu": 28,
+          "kelembapan": 46,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7,
+          "awan": 40
+        },
+        {
+          "tanggal": "2026-08-23 16:00:00",
+          "suhu": 24,
+          "kelembapan": 68,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 6.8,
+          "awan": 39
+        },
+        {
+          "tanggal": "2026-08-23 19:00:00",
+          "suhu": 20,
+          "kelembapan": 89,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 6.8,
+          "awan": 81
+        },
+        {
+          "tanggal": "2026-08-23 22:00:00",
+          "suhu": 19,
+          "kelembapan": 92,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 6.2,
+          "awan": 92
+        }
+      ]
+    },
+    {
+      "wilayah": "Kabupaten Tasikmalaya",
+      "code": "32.06.01.2001",
+      "district": "Cipatujah",
+      "village": "Ciheras",
+      "forecast": [
+        {
+          "tanggal": "2026-08-21 15:00:00",
+          "suhu": 27,
+          "kelembapan": 76,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 16.9,
+          "awan": 75
+        },
+        {
+          "tanggal": "2026-08-21 18:00:00",
+          "suhu": 25,
+          "kelembapan": 85,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 14.5,
+          "awan": 92
+        },
+        {
+          "tanggal": "2026-08-21 21:00:00",
+          "suhu": 25,
+          "kelembapan": 89,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 14,
+          "awan": 87
+        },
+        {
+          "tanggal": "2026-08-22 00:00:00",
+          "suhu": 24,
+          "kelembapan": 92,
+          "cuaca": "Cerah",
+          "hujan": 0.1,
+          "angin": 13,
+          "awan": 46
+        },
+        {
+          "tanggal": "2026-08-22 03:00:00",
+          "suhu": 23,
+          "kelembapan": 92,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 13.3,
+          "awan": 54
+        },
+        {
+          "tanggal": "2026-08-22 06:00:00",
+          "suhu": 24,
+          "kelembapan": 89,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 15.2,
+          "awan": 13
+        },
+        {
+          "tanggal": "2026-08-22 09:00:00",
+          "suhu": 28,
+          "kelembapan": 67,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 16,
+          "awan": 53
+        },
+        {
+          "tanggal": "2026-08-22 12:00:00",
+          "suhu": 29,
+          "kelembapan": 67,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 20,
+          "awan": 44
+        },
+        {
+          "tanggal": "2026-08-22 15:00:00",
+          "suhu": 27,
+          "kelembapan": 74,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 19.9,
+          "awan": 22
+        },
+        {
+          "tanggal": "2026-08-22 18:00:00",
+          "suhu": 26,
+          "kelembapan": 80,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 15.2,
+          "awan": 41
+        },
+        {
+          "tanggal": "2026-08-22 21:00:00",
+          "suhu": 25,
+          "kelembapan": 86,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 12.9,
+          "awan": 68
+        },
+        {
+          "tanggal": "2026-08-23 00:00:00",
+          "suhu": 24,
+          "kelembapan": 89,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 12.1,
+          "awan": 64
+        },
+        {
+          "tanggal": "2026-08-23 03:00:00",
+          "suhu": 24,
+          "kelembapan": 88,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 13.3,
+          "awan": 33
+        },
+        {
+          "tanggal": "2026-08-23 06:00:00",
+          "suhu": 24,
+          "kelembapan": 84,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 14.7,
+          "awan": 21
+        },
+        {
+          "tanggal": "2026-08-23 09:00:00",
+          "suhu": 27,
+          "kelembapan": 72,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 14.7,
+          "awan": 95
+        },
+        {
+          "tanggal": "2026-08-23 12:00:00",
+          "suhu": 28,
+          "kelembapan": 72,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 22.5,
+          "awan": 79
+        },
+        {
+          "tanggal": "2026-08-23 15:00:00",
+          "suhu": 26,
+          "kelembapan": 75,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 22.5,
+          "awan": 94
+        },
+        {
+          "tanggal": "2026-08-23 18:00:00",
+          "suhu": 25,
+          "kelembapan": 80,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 16.7,
+          "awan": 85
+        },
+        {
+          "tanggal": "2026-08-23 21:00:00",
+          "suhu": 25,
+          "kelembapan": 82,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 16.7,
+          "awan": 96
+        }
+      ]
+    },
+    {
+      "wilayah": "Kabupaten Ciamis",
+      "code": "32.07.01.1001",
+      "district": "Ciamis",
+      "village": "Ciamis",
+      "forecast": [
+        {
+          "tanggal": "2026-08-21 16:00:00",
+          "suhu": 26,
+          "kelembapan": 73,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 9.9,
+          "awan": 46
+        },
+        {
+          "tanggal": "2026-08-21 19:00:00",
+          "suhu": 23,
+          "kelembapan": 91,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 5.5,
+          "awan": 100
+        },
+        {
+          "tanggal": "2026-08-21 22:00:00",
+          "suhu": 22,
+          "kelembapan": 97,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0.2,
+          "angin": 6.8,
+          "awan": 85
+        },
+        {
+          "tanggal": "2026-08-22 01:00:00",
+          "suhu": 22,
+          "kelembapan": 99,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 3.2,
+          "awan": 80
+        },
+        {
+          "tanggal": "2026-08-22 04:00:00",
+          "suhu": 21,
+          "kelembapan": 99,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 1.6,
+          "awan": 80
+        },
+        {
+          "tanggal": "2026-08-22 07:00:00",
+          "suhu": 23,
+          "kelembapan": 92,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 2.3,
+          "awan": 59
+        },
+        {
+          "tanggal": "2026-08-22 10:00:00",
+          "suhu": 28,
+          "kelembapan": 64,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 4.2,
+          "awan": 51
+        },
+        {
+          "tanggal": "2026-08-22 13:00:00",
+          "suhu": 29,
+          "kelembapan": 55,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 6.7,
+          "awan": 23
+        },
+        {
+          "tanggal": "2026-08-22 16:00:00",
+          "suhu": 26,
+          "kelembapan": 76,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 11.2,
+          "awan": 53
+        },
+        {
+          "tanggal": "2026-08-22 19:00:00",
+          "suhu": 23,
+          "kelembapan": 93,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 8.4,
+          "awan": 81
+        },
+        {
+          "tanggal": "2026-08-22 22:00:00",
+          "suhu": 22,
+          "kelembapan": 96,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 3.5,
+          "awan": 92
+        },
+        {
+          "tanggal": "2026-08-23 01:00:00",
+          "suhu": 22,
+          "kelembapan": 98,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 1.1,
+          "awan": 84
+        },
+        {
+          "tanggal": "2026-08-23 04:00:00",
+          "suhu": 21,
+          "kelembapan": 98,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 2.6,
+          "awan": 83
+        },
+        {
+          "tanggal": "2026-08-23 07:00:00",
+          "suhu": 23,
+          "kelembapan": 93,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 2,
+          "awan": 93
+        },
+        {
+          "tanggal": "2026-08-23 10:00:00",
+          "suhu": 26,
+          "kelembapan": 74,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 9.1,
+          "awan": 82
+        },
+        {
+          "tanggal": "2026-08-23 13:00:00",
+          "suhu": 28,
+          "kelembapan": 62,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 9.1,
+          "awan": 92
+        },
+        {
+          "tanggal": "2026-08-23 16:00:00",
+          "suhu": 25,
+          "kelembapan": 82,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 10.9,
+          "awan": 78
+        },
+        {
+          "tanggal": "2026-08-23 19:00:00",
+          "suhu": 23,
+          "kelembapan": 91,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 10.9,
+          "awan": 92
+        },
+        {
+          "tanggal": "2026-08-23 22:00:00",
+          "suhu": 22,
+          "kelembapan": 94,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 5.3,
+          "awan": 100
+        }
+      ]
+    },
+    {
+      "wilayah": "Kabupaten Kuningan",
+      "code": "32.08.01.2001",
+      "district": "Kadugede",
+      "village": "Sindangjawa",
+      "forecast": [
+        {
+          "tanggal": "2026-08-21 15:00:00",
+          "suhu": 26,
+          "kelembapan": 63,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 12.5,
+          "awan": 14
+        },
+        {
+          "tanggal": "2026-08-21 18:00:00",
+          "suhu": 21,
+          "kelembapan": 90,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 2.7,
+          "awan": 29
+        },
+        {
+          "tanggal": "2026-08-21 21:00:00",
+          "suhu": 21,
+          "kelembapan": 96,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 9.6,
+          "awan": 98
+        },
+        {
+          "tanggal": "2026-08-22 00:00:00",
+          "suhu": 20,
+          "kelembapan": 97,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0.1,
+          "angin": 11.1,
+          "awan": 89
+        },
+        {
+          "tanggal": "2026-08-22 03:00:00",
+          "suhu": 20,
+          "kelembapan": 97,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 11.1,
+          "awan": 93
+        },
+        {
+          "tanggal": "2026-08-22 06:00:00",
+          "suhu": 20,
+          "kelembapan": 96,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 11.2,
+          "awan": 92
+        },
+        {
+          "tanggal": "2026-08-22 09:00:00",
+          "suhu": 25,
+          "kelembapan": 69,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 9.8,
+          "awan": 62
+        },
+        {
+          "tanggal": "2026-08-22 12:00:00",
+          "suhu": 28,
+          "kelembapan": 52,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 8.2,
+          "awan": 46
+        },
+        {
+          "tanggal": "2026-08-22 15:00:00",
+          "suhu": 26,
+          "kelembapan": 65,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 6.3,
+          "awan": 50
+        },
+        {
+          "tanggal": "2026-08-22 18:00:00",
+          "suhu": 21,
+          "kelembapan": 93,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 10.5,
+          "awan": 87
+        },
+        {
+          "tanggal": "2026-08-22 21:00:00",
+          "suhu": 20,
+          "kelembapan": 96,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 12.6,
+          "awan": 93
+        },
+        {
+          "tanggal": "2026-08-23 00:00:00",
+          "suhu": 20,
+          "kelembapan": 97,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 11.9,
+          "awan": 92
+        },
+        {
+          "tanggal": "2026-08-23 03:00:00",
+          "suhu": 20,
+          "kelembapan": 97,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 11.2,
+          "awan": 88
+        },
+        {
+          "tanggal": "2026-08-23 06:00:00",
+          "suhu": 20,
+          "kelembapan": 96,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 11.3,
+          "awan": 99
+        },
+        {
+          "tanggal": "2026-08-23 09:00:00",
+          "suhu": 24,
+          "kelembapan": 73,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 11.3,
+          "awan": 92
+        },
+        {
+          "tanggal": "2026-08-23 12:00:00",
+          "suhu": 27,
+          "kelembapan": 58,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 12.8,
+          "awan": 44
+        },
+        {
+          "tanggal": "2026-08-23 15:00:00",
+          "suhu": 25,
+          "kelembapan": 74,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 12.8,
+          "awan": 51
+        },
+        {
+          "tanggal": "2026-08-23 18:00:00",
+          "suhu": 21,
+          "kelembapan": 93,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 12.8,
+          "awan": 90
+        },
+        {
+          "tanggal": "2026-08-23 21:00:00",
+          "suhu": 20,
+          "kelembapan": 95,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 12.8,
+          "awan": 91
+        }
+      ]
+    },
+    {
+      "wilayah": "Kabupaten Cirebon",
+      "code": "32.09.01.2008",
+      "district": "Waled",
+      "village": "Waled Desa",
+      "forecast": [
+        {
+          "tanggal": "2026-08-21 15:00:00",
+          "suhu": 30,
+          "kelembapan": 55,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 16.1,
+          "awan": 2
+        },
+        {
+          "tanggal": "2026-08-21 18:00:00",
+          "suhu": 28,
+          "kelembapan": 66,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 1.7,
+          "awan": 8
+        },
+        {
+          "tanggal": "2026-08-21 21:00:00",
+          "suhu": 27,
+          "kelembapan": 70,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 6.8,
+          "awan": 85
+        },
+        {
+          "tanggal": "2026-08-22 00:00:00",
+          "suhu": 25,
+          "kelembapan": 81,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 10.3,
+          "awan": 5
+        },
+        {
+          "tanggal": "2026-08-22 03:00:00",
+          "suhu": 24,
+          "kelembapan": 83,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 9.8,
+          "awan": 29
+        },
+        {
+          "tanggal": "2026-08-22 06:00:00",
+          "suhu": 26,
+          "kelembapan": 75,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 10,
+          "awan": 24
+        },
+        {
+          "tanggal": "2026-08-22 09:00:00",
+          "suhu": 32,
+          "kelembapan": 49,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 4.4,
+          "awan": 17
+        },
+        {
+          "tanggal": "2026-08-22 12:00:00",
+          "suhu": 34,
+          "kelembapan": 44,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 12.8,
+          "awan": 5
+        },
+        {
+          "tanggal": "2026-08-22 15:00:00",
+          "suhu": 31,
+          "kelembapan": 59,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 13.8,
+          "awan": 20
+        },
+        {
+          "tanggal": "2026-08-22 18:00:00",
+          "suhu": 28,
+          "kelembapan": 70,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 3.5,
+          "awan": 37
+        },
+        {
+          "tanggal": "2026-08-22 21:00:00",
+          "suhu": 27,
+          "kelembapan": 75,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 12.4,
+          "awan": 9
+        },
+        {
+          "tanggal": "2026-08-23 00:00:00",
+          "suhu": 25,
+          "kelembapan": 80,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 11,
+          "awan": 11
+        },
+        {
+          "tanggal": "2026-08-23 03:00:00",
+          "suhu": 25,
+          "kelembapan": 81,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 10,
+          "awan": 4
+        },
+        {
+          "tanggal": "2026-08-23 06:00:00",
+          "suhu": 26,
+          "kelembapan": 75,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 10.2,
+          "awan": 90
+        },
+        {
+          "tanggal": "2026-08-23 09:00:00",
+          "suhu": 32,
+          "kelembapan": 49,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 10.2,
+          "awan": 72
+        },
+        {
+          "tanggal": "2026-08-23 12:00:00",
+          "suhu": 35,
+          "kelembapan": 41,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 1.6,
+          "awan": 44
+        },
+        {
+          "tanggal": "2026-08-23 15:00:00",
+          "suhu": 32,
+          "kelembapan": 53,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 1.6,
+          "awan": 59
+        },
+        {
+          "tanggal": "2026-08-23 18:00:00",
+          "suhu": 28,
+          "kelembapan": 65,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 14,
+          "awan": 29
+        },
+        {
+          "tanggal": "2026-08-23 21:00:00",
+          "suhu": 26,
+          "kelembapan": 71,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 14,
+          "awan": 30
+        }
+      ]
+    },
+    {
+      "wilayah": "Kabupaten Majalengka",
+      "code": "32.10.01.2001",
+      "district": "Lemahsugih",
+      "village": "Cipasung",
+      "forecast": [
+        {
+          "tanggal": "2026-08-21 15:00:00",
+          "suhu": 27,
+          "kelembapan": 56,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 3.6,
+          "awan": 13
+        },
+        {
+          "tanggal": "2026-08-21 18:00:00",
+          "suhu": 22,
+          "kelembapan": 82,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 5.3,
+          "awan": 23
+        },
+        {
+          "tanggal": "2026-08-21 21:00:00",
+          "suhu": 21,
+          "kelembapan": 91,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 5.2,
+          "awan": 84
+        },
+        {
+          "tanggal": "2026-08-22 00:00:00",
+          "suhu": 21,
+          "kelembapan": 91,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0.1,
+          "angin": 6.5,
+          "awan": 90
+        },
+        {
+          "tanggal": "2026-08-22 03:00:00",
+          "suhu": 20,
+          "kelembapan": 92,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 7.4,
+          "awan": 82
+        },
+        {
+          "tanggal": "2026-08-22 06:00:00",
+          "suhu": 20,
+          "kelembapan": 89,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7,
+          "awan": 56
+        },
+        {
+          "tanggal": "2026-08-22 09:00:00",
+          "suhu": 25,
+          "kelembapan": 61,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7.1,
+          "awan": 27
+        },
+        {
+          "tanggal": "2026-08-22 12:00:00",
+          "suhu": 29,
+          "kelembapan": 47,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7.1,
+          "awan": 20
+        },
+        {
+          "tanggal": "2026-08-22 15:00:00",
+          "suhu": 28,
+          "kelembapan": 53,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7,
+          "awan": 25
+        },
+        {
+          "tanggal": "2026-08-22 18:00:00",
+          "suhu": 22,
+          "kelembapan": 85,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 6.3,
+          "awan": 58
+        },
+        {
+          "tanggal": "2026-08-22 21:00:00",
+          "suhu": 22,
+          "kelembapan": 89,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 6.4,
+          "awan": 82
+        },
+        {
+          "tanggal": "2026-08-23 00:00:00",
+          "suhu": 21,
+          "kelembapan": 90,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 6.7,
+          "awan": 71
+        },
+        {
+          "tanggal": "2026-08-23 03:00:00",
+          "suhu": 20,
+          "kelembapan": 93,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 6.4,
+          "awan": 79
+        },
+        {
+          "tanggal": "2026-08-23 06:00:00",
+          "suhu": 21,
+          "kelembapan": 87,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 7,
+          "awan": 96
+        },
+        {
+          "tanggal": "2026-08-23 09:00:00",
+          "suhu": 26,
+          "kelembapan": 59,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 7,
+          "awan": 74
+        },
+        {
+          "tanggal": "2026-08-23 12:00:00",
+          "suhu": 28,
+          "kelembapan": 48,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7.9,
+          "awan": 29
+        },
+        {
+          "tanggal": "2026-08-23 15:00:00",
+          "suhu": 28,
+          "kelembapan": 49,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7.9,
+          "awan": 43
+        },
+        {
+          "tanggal": "2026-08-23 18:00:00",
+          "suhu": 22,
+          "kelembapan": 86,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 7.4,
+          "awan": 74
+        },
+        {
+          "tanggal": "2026-08-23 21:00:00",
+          "suhu": 21,
+          "kelembapan": 88,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 7.4,
+          "awan": 89
+        }
+      ]
+    },
+    {
+      "wilayah": "Kabupaten Sumedang",
+      "code": "32.11.01.2001",
+      "district": "Wado",
+      "village": "Cimungkal",
+      "forecast": [
+        {
+          "tanggal": "2026-08-21 16:00:00",
+          "suhu": 26,
+          "kelembapan": 60,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7.3,
+          "awan": 17
+        },
+        {
+          "tanggal": "2026-08-21 19:00:00",
+          "suhu": 22,
+          "kelembapan": 81,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 3,
+          "awan": 16
+        },
+        {
+          "tanggal": "2026-08-21 22:00:00",
+          "suhu": 22,
+          "kelembapan": 87,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 7.4,
+          "awan": 60
+        },
+        {
+          "tanggal": "2026-08-22 01:00:00",
+          "suhu": 21,
+          "kelembapan": 88,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 8.8,
+          "awan": 54
+        },
+        {
+          "tanggal": "2026-08-22 04:00:00",
+          "suhu": 21,
+          "kelembapan": 90,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 9.9,
+          "awan": 23
+        },
+        {
+          "tanggal": "2026-08-22 07:00:00",
+          "suhu": 23,
+          "kelembapan": 74,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 10.4,
+          "awan": 24
+        },
+        {
+          "tanggal": "2026-08-22 10:00:00",
+          "suhu": 28,
+          "kelembapan": 50,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 9.6,
+          "awan": 20
+        },
+        {
+          "tanggal": "2026-08-22 13:00:00",
+          "suhu": 30,
+          "kelembapan": 44,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 2.4,
+          "awan": 25
+        },
+        {
+          "tanggal": "2026-08-22 16:00:00",
+          "suhu": 27,
+          "kelembapan": 58,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 3.2,
+          "awan": 28
+        },
+        {
+          "tanggal": "2026-08-22 19:00:00",
+          "suhu": 22,
+          "kelembapan": 84,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7.2,
+          "awan": 56
+        },
+        {
+          "tanggal": "2026-08-22 22:00:00",
+          "suhu": 22,
+          "kelembapan": 85,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 9.4,
+          "awan": 57
+        },
+        {
+          "tanggal": "2026-08-23 01:00:00",
+          "suhu": 21,
+          "kelembapan": 89,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 10,
+          "awan": 50
+        },
+        {
+          "tanggal": "2026-08-23 04:00:00",
+          "suhu": 21,
+          "kelembapan": 90,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 9.9,
+          "awan": 65
+        },
+        {
+          "tanggal": "2026-08-23 07:00:00",
+          "suhu": 24,
+          "kelembapan": 72,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 10.7,
+          "awan": 90
+        },
+        {
+          "tanggal": "2026-08-23 10:00:00",
+          "suhu": 29,
+          "kelembapan": 49,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 6.6,
+          "awan": 54
+        },
+        {
+          "tanggal": "2026-08-23 13:00:00",
+          "suhu": 30,
+          "kelembapan": 43,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 6.6,
+          "awan": 66
+        },
+        {
+          "tanggal": "2026-08-23 16:00:00",
+          "suhu": 28,
+          "kelembapan": 53,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 10.8,
+          "awan": 16
+        },
+        {
+          "tanggal": "2026-08-23 19:00:00",
+          "suhu": 23,
+          "kelembapan": 81,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 10.8,
+          "awan": 57
+        },
+        {
+          "tanggal": "2026-08-23 22:00:00",
+          "suhu": 22,
+          "kelembapan": 83,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 11,
+          "awan": 73
+        }
+      ]
+    },
+    {
+      "wilayah": "Kabupaten Indramayu",
+      "code": "32.12.01.2007",
+      "district": "Haurgeulis",
+      "village": "Haurkolot",
+      "forecast": [
+        {
+          "tanggal": "2026-08-21 15:00:00",
+          "suhu": 31,
+          "kelembapan": 42,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 18.7,
+          "awan": 1
+        },
+        {
+          "tanggal": "2026-08-21 18:00:00",
+          "suhu": 28,
+          "kelembapan": 64,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 10.3,
+          "awan": 0
+        },
+        {
+          "tanggal": "2026-08-21 21:00:00",
+          "suhu": 26,
+          "kelembapan": 77,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7.6,
+          "awan": 0
+        },
+        {
+          "tanggal": "2026-08-22 00:00:00",
+          "suhu": 25,
+          "kelembapan": 81,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 6.2,
+          "awan": 0
+        },
+        {
+          "tanggal": "2026-08-22 03:00:00",
+          "suhu": 24,
+          "kelembapan": 84,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 4.5,
+          "awan": 1
+        },
+        {
+          "tanggal": "2026-08-22 06:00:00",
+          "suhu": 25,
+          "kelembapan": 77,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 8.4,
+          "awan": 7
+        },
+        {
+          "tanggal": "2026-08-22 09:00:00",
+          "suhu": 31,
+          "kelembapan": 50,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 10.8,
+          "awan": 9
+        },
+        {
+          "tanggal": "2026-08-22 12:00:00",
+          "suhu": 34,
+          "kelembapan": 42,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 8.8,
+          "awan": 5
+        },
+        {
+          "tanggal": "2026-08-22 15:00:00",
+          "suhu": 32,
+          "kelembapan": 49,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 16.2,
+          "awan": 0
+        },
+        {
+          "tanggal": "2026-08-22 18:00:00",
+          "suhu": 28,
+          "kelembapan": 69,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 8.5,
+          "awan": 22
+        },
+        {
+          "tanggal": "2026-08-22 21:00:00",
+          "suhu": 26,
+          "kelembapan": 76,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 3.6,
+          "awan": 3
+        },
+        {
+          "tanggal": "2026-08-23 00:00:00",
+          "suhu": 25,
+          "kelembapan": 84,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 2.6,
+          "awan": 6
+        },
+        {
+          "tanggal": "2026-08-23 03:00:00",
+          "suhu": 23,
+          "kelembapan": 89,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 3.4,
+          "awan": 2
+        },
+        {
+          "tanggal": "2026-08-23 06:00:00",
+          "suhu": 24,
+          "kelembapan": 83,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 1.3,
+          "awan": 62
+        },
+        {
+          "tanggal": "2026-08-23 09:00:00",
+          "suhu": 31,
+          "kelembapan": 51,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 1.3,
+          "awan": 76
+        },
+        {
+          "tanggal": "2026-08-23 12:00:00",
+          "suhu": 34,
+          "kelembapan": 41,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 5.7,
+          "awan": 85
+        },
+        {
+          "tanggal": "2026-08-23 15:00:00",
+          "suhu": 31,
+          "kelembapan": 58,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 5.7,
+          "awan": 72
+        },
+        {
+          "tanggal": "2026-08-23 18:00:00",
+          "suhu": 28,
+          "kelembapan": 73,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 8.3,
+          "awan": 74
+        },
+        {
+          "tanggal": "2026-08-23 21:00:00",
+          "suhu": 27,
+          "kelembapan": 76,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 8.3,
+          "awan": 53
+        }
+      ]
+    },
+    {
+      "wilayah": "Kabupaten Subang",
+      "code": "32.13.01.2003",
+      "district": "Sagalaherang",
+      "village": "Sukamandi",
+      "forecast": [
+        {
+          "tanggal": "2026-08-21 15:00:00",
+          "suhu": 24,
+          "kelembapan": 62,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 11.6,
+          "awan": 19
+        },
+        {
+          "tanggal": "2026-08-21 18:00:00",
+          "suhu": 20,
+          "kelembapan": 80,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7.7,
+          "awan": 10
+        },
+        {
+          "tanggal": "2026-08-21 21:00:00",
+          "suhu": 18,
+          "kelembapan": 89,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 4.7,
+          "awan": 0
+        },
+        {
+          "tanggal": "2026-08-22 00:00:00",
+          "suhu": 18,
+          "kelembapan": 88,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 2.5,
+          "awan": 1
+        },
+        {
+          "tanggal": "2026-08-22 03:00:00",
+          "suhu": 17,
+          "kelembapan": 91,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 1.6,
+          "awan": 7
+        },
+        {
+          "tanggal": "2026-08-22 06:00:00",
+          "suhu": 19,
+          "kelembapan": 85,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 1.6,
+          "awan": 11
+        },
+        {
+          "tanggal": "2026-08-22 09:00:00",
+          "suhu": 25,
+          "kelembapan": 61,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 6.5,
+          "awan": 25
+        },
+        {
+          "tanggal": "2026-08-22 12:00:00",
+          "suhu": 27,
+          "kelembapan": 54,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 11,
+          "awan": 33
+        },
+        {
+          "tanggal": "2026-08-22 15:00:00",
+          "suhu": 26,
+          "kelembapan": 53,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 10.1,
+          "awan": 41
+        },
+        {
+          "tanggal": "2026-08-22 18:00:00",
+          "suhu": 20,
+          "kelembapan": 87,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 5,
+          "awan": 7
+        },
+        {
+          "tanggal": "2026-08-22 21:00:00",
+          "suhu": 19,
+          "kelembapan": 94,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 2.3,
+          "awan": 30
+        },
+        {
+          "tanggal": "2026-08-23 00:00:00",
+          "suhu": 18,
+          "kelembapan": 95,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 2.2,
+          "awan": 56
+        },
+        {
+          "tanggal": "2026-08-23 03:00:00",
+          "suhu": 17,
+          "kelembapan": 97,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 2.1,
+          "awan": 67
+        },
+        {
+          "tanggal": "2026-08-23 06:00:00",
+          "suhu": 20,
+          "kelembapan": 86,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 1.9,
+          "awan": 86
+        },
+        {
+          "tanggal": "2026-08-23 09:00:00",
+          "suhu": 25,
+          "kelembapan": 63,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 1.9,
+          "awan": 73
+        },
+        {
+          "tanggal": "2026-08-23 12:00:00",
+          "suhu": 27,
+          "kelembapan": 54,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 10.5,
+          "awan": 79
+        },
+        {
+          "tanggal": "2026-08-23 15:00:00",
+          "suhu": 26,
+          "kelembapan": 52,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 10.5,
+          "awan": 90
+        },
+        {
+          "tanggal": "2026-08-23 18:00:00",
+          "suhu": 20,
+          "kelembapan": 95,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 5.2,
+          "awan": 70
+        },
+        {
+          "tanggal": "2026-08-23 21:00:00",
+          "suhu": 20,
+          "kelembapan": 97,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 5.2,
+          "awan": 87
+        }
+      ]
+    },
+    {
+      "wilayah": "Kabupaten Purwakarta",
+      "code": "32.14.01.1001",
+      "district": "Purwakarta",
+      "village": "Nagri Kidul",
+      "forecast": [
+        {
+          "tanggal": "2026-08-21 15:00:00",
+          "suhu": 32,
+          "kelembapan": 44,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 14.8,
+          "awan": 24
+        },
+        {
+          "tanggal": "2026-08-21 18:00:00",
+          "suhu": 27,
+          "kelembapan": 66,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 9.9,
+          "awan": 2
+        },
+        {
+          "tanggal": "2026-08-21 21:00:00",
+          "suhu": 25,
+          "kelembapan": 73,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 3.5,
+          "awan": 0
+        },
+        {
+          "tanggal": "2026-08-22 00:00:00",
+          "suhu": 24,
+          "kelembapan": 81,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 3.7,
+          "awan": 0
+        },
+        {
+          "tanggal": "2026-08-22 03:00:00",
+          "suhu": 23,
+          "kelembapan": 81,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 4.4,
+          "awan": 0
+        },
+        {
+          "tanggal": "2026-08-22 06:00:00",
+          "suhu": 25,
+          "kelembapan": 75,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 6,
+          "awan": 1
+        },
+        {
+          "tanggal": "2026-08-22 09:00:00",
+          "suhu": 30,
+          "kelembapan": 51,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 6.8,
+          "awan": 1
+        },
+        {
+          "tanggal": "2026-08-22 12:00:00",
+          "suhu": 34,
+          "kelembapan": 38,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 10,
+          "awan": 0
+        },
+        {
+          "tanggal": "2026-08-22 15:00:00",
+          "suhu": 31,
+          "kelembapan": 52,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 14.8,
+          "awan": 18
+        },
+        {
+          "tanggal": "2026-08-22 18:00:00",
+          "suhu": 27,
+          "kelembapan": 69,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7.2,
+          "awan": 10
+        },
+        {
+          "tanggal": "2026-08-22 21:00:00",
+          "suhu": 25,
+          "kelembapan": 81,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 0.7,
+          "awan": 18
+        },
+        {
+          "tanggal": "2026-08-23 00:00:00",
+          "suhu": 24,
+          "kelembapan": 85,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 1.7,
+          "awan": 5
+        },
+        {
+          "tanggal": "2026-08-23 03:00:00",
+          "suhu": 22,
+          "kelembapan": 89,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 1.9,
+          "awan": 21
+        },
+        {
+          "tanggal": "2026-08-23 06:00:00",
+          "suhu": 25,
+          "kelembapan": 79,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 3,
+          "awan": 73
+        },
+        {
+          "tanggal": "2026-08-23 09:00:00",
+          "suhu": 30,
+          "kelembapan": 53,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 3,
+          "awan": 77
+        },
+        {
+          "tanggal": "2026-08-23 12:00:00",
+          "suhu": 34,
+          "kelembapan": 40,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 8.7,
+          "awan": 72
+        },
+        {
+          "tanggal": "2026-08-23 15:00:00",
+          "suhu": 31,
+          "kelembapan": 55,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 8.7,
+          "awan": 91
+        },
+        {
+          "tanggal": "2026-08-23 18:00:00",
+          "suhu": 27,
+          "kelembapan": 75,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 8.3,
+          "awan": 67
+        },
+        {
+          "tanggal": "2026-08-23 21:00:00",
+          "suhu": 26,
+          "kelembapan": 81,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 8.3,
+          "awan": 77
+        }
+      ]
+    },
+    {
+      "wilayah": "Kabupaten Karawang",
+      "code": "32.15.01.1001",
+      "district": "Karawang Barat",
+      "village": "Karawang Kulon",
+      "forecast": [
+        {
+          "tanggal": "2026-08-21 16:00:00",
+          "suhu": 30,
+          "kelembapan": 57,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 20.2,
+          "awan": 4
+        },
+        {
+          "tanggal": "2026-08-21 19:00:00",
+          "suhu": 27,
+          "kelembapan": 73,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 12,
+          "awan": 1
+        },
+        {
+          "tanggal": "2026-08-21 22:00:00",
+          "suhu": 26,
+          "kelembapan": 81,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7.5,
+          "awan": 0
+        },
+        {
+          "tanggal": "2026-08-22 01:00:00",
+          "suhu": 25,
+          "kelembapan": 81,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 6.2,
+          "awan": 0
+        },
+        {
+          "tanggal": "2026-08-22 04:00:00",
+          "suhu": 24,
+          "kelembapan": 84,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7.8,
+          "awan": 0
+        },
+        {
+          "tanggal": "2026-08-22 07:00:00",
+          "suhu": 28,
+          "kelembapan": 66,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 4.3,
+          "awan": 0
+        },
+        {
+          "tanggal": "2026-08-22 10:00:00",
+          "suhu": 33,
+          "kelembapan": 45,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 10.4,
+          "awan": 0
+        },
+        {
+          "tanggal": "2026-08-22 13:00:00",
+          "suhu": 33,
+          "kelembapan": 47,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 16.4,
+          "awan": 4
+        },
+        {
+          "tanggal": "2026-08-22 16:00:00",
+          "suhu": 30,
+          "kelembapan": 58,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 18,
+          "awan": 0
+        },
+        {
+          "tanggal": "2026-08-22 19:00:00",
+          "suhu": 27,
+          "kelembapan": 76,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 11.1,
+          "awan": 8
+        },
+        {
+          "tanggal": "2026-08-22 22:00:00",
+          "suhu": 26,
+          "kelembapan": 80,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 3.9,
+          "awan": 8
+        },
+        {
+          "tanggal": "2026-08-23 01:00:00",
+          "suhu": 25,
+          "kelembapan": 84,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 5.2,
+          "awan": 1
+        },
+        {
+          "tanggal": "2026-08-23 04:00:00",
+          "suhu": 24,
+          "kelembapan": 86,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 2.8,
+          "awan": 0
+        },
+        {
+          "tanggal": "2026-08-23 07:00:00",
+          "suhu": 28,
+          "kelembapan": 68,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 5.9,
+          "awan": 84
+        },
+        {
+          "tanggal": "2026-08-23 10:00:00",
+          "suhu": 33,
+          "kelembapan": 46,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 8.4,
+          "awan": 90
+        },
+        {
+          "tanggal": "2026-08-23 13:00:00",
+          "suhu": 35,
+          "kelembapan": 40,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 8.4,
+          "awan": 100
+        },
+        {
+          "tanggal": "2026-08-23 16:00:00",
+          "suhu": 30,
+          "kelembapan": 63,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 8.9,
+          "awan": 98
+        },
+        {
+          "tanggal": "2026-08-23 19:00:00",
+          "suhu": 28,
+          "kelembapan": 73,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 8.9,
+          "awan": 51
+        },
+        {
+          "tanggal": "2026-08-23 22:00:00",
+          "suhu": 27,
+          "kelembapan": 78,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 1.5,
+          "awan": 32
+        }
+      ]
+    },
+    {
+      "wilayah": "Kabupaten Bekasi",
+      "code": "32.16.01.2001",
+      "district": "Tarumajaya",
+      "village": "Sagara Makmur",
+      "forecast": [
+        {
+          "tanggal": "2026-08-21 15:00:00",
+          "suhu": 30,
+          "kelembapan": 57,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 17.3,
+          "awan": 9
+        },
+        {
+          "tanggal": "2026-08-21 18:00:00",
+          "suhu": 28,
+          "kelembapan": 70,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 10.4,
+          "awan": 1
+        },
+        {
+          "tanggal": "2026-08-21 21:00:00",
+          "suhu": 26,
+          "kelembapan": 81,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 8.2,
+          "awan": 3
+        },
+        {
+          "tanggal": "2026-08-22 00:00:00",
+          "suhu": 25,
+          "kelembapan": 86,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7.7,
+          "awan": 0
+        },
+        {
+          "tanggal": "2026-08-22 03:00:00",
+          "suhu": 25,
+          "kelembapan": 85,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7.4,
+          "awan": 0
+        },
+        {
+          "tanggal": "2026-08-22 06:00:00",
+          "suhu": 26,
+          "kelembapan": 81,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 8.2,
+          "awan": 0
+        },
+        {
+          "tanggal": "2026-08-22 09:00:00",
+          "suhu": 30,
+          "kelembapan": 56,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 11.1,
+          "awan": 0
+        },
+        {
+          "tanggal": "2026-08-22 12:00:00",
+          "suhu": 32,
+          "kelembapan": 52,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 16,
+          "awan": 8
+        },
+        {
+          "tanggal": "2026-08-22 15:00:00",
+          "suhu": 30,
+          "kelembapan": 59,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 19.1,
+          "awan": 0
+        },
+        {
+          "tanggal": "2026-08-22 18:00:00",
+          "suhu": 28,
+          "kelembapan": 75,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 10.1,
+          "awan": 0
+        },
+        {
+          "tanggal": "2026-08-22 21:00:00",
+          "suhu": 26,
+          "kelembapan": 80,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7.5,
+          "awan": 58
+        },
+        {
+          "tanggal": "2026-08-23 00:00:00",
+          "suhu": 26,
+          "kelembapan": 86,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 5.5,
+          "awan": 2
+        },
+        {
+          "tanggal": "2026-08-23 03:00:00",
+          "suhu": 25,
+          "kelembapan": 89,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 6.1,
+          "awan": 2
+        },
+        {
+          "tanggal": "2026-08-23 06:00:00",
+          "suhu": 26,
+          "kelembapan": 82,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 4.7,
+          "awan": 50
+        },
+        {
+          "tanggal": "2026-08-23 09:00:00",
+          "suhu": 30,
+          "kelembapan": 59,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 4.7,
+          "awan": 94
+        },
+        {
+          "tanggal": "2026-08-23 12:00:00",
+          "suhu": 31,
+          "kelembapan": 64,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 14.9,
+          "awan": 98
+        },
+        {
+          "tanggal": "2026-08-23 15:00:00",
+          "suhu": 30,
+          "kelembapan": 67,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 14.9,
+          "awan": 95
+        },
+        {
+          "tanggal": "2026-08-23 18:00:00",
+          "suhu": 28,
+          "kelembapan": 77,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 10.3,
+          "awan": 59
+        },
+        {
+          "tanggal": "2026-08-23 21:00:00",
+          "suhu": 27,
+          "kelembapan": 80,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 10.3,
+          "awan": 65
+        }
+      ]
+    },
+    {
+      "wilayah": "Kabupaten Bandung Barat",
+      "code": "32.17.01.2001",
+      "district": "Lembang",
+      "village": "Pagerwangi",
+      "forecast": [
+        {
+          "tanggal": "2026-08-21 16:00:00",
+          "suhu": 24,
+          "kelembapan": 59,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 6,
+          "awan": 23
+        },
+        {
+          "tanggal": "2026-08-21 19:00:00",
+          "suhu": 21,
+          "kelembapan": 74,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 4.3,
+          "awan": 8
+        },
+        {
+          "tanggal": "2026-08-21 22:00:00",
+          "suhu": 19,
+          "kelembapan": 85,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 2.2,
+          "awan": 3
+        },
+        {
+          "tanggal": "2026-08-22 01:00:00",
+          "suhu": 18,
+          "kelembapan": 91,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 4.9,
+          "awan": 2
+        },
+        {
+          "tanggal": "2026-08-22 04:00:00",
+          "suhu": 16,
+          "kelembapan": 97,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 4,
+          "awan": 29
+        },
+        {
+          "tanggal": "2026-08-22 07:00:00",
+          "suhu": 21,
+          "kelembapan": 71,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 5.5,
+          "awan": 2
+        },
+        {
+          "tanggal": "2026-08-22 10:00:00",
+          "suhu": 27,
+          "kelembapan": 44,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 5.6,
+          "awan": 8
+        },
+        {
+          "tanggal": "2026-08-22 13:00:00",
+          "suhu": 28,
+          "kelembapan": 47,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7.6,
+          "awan": 34
+        },
+        {
+          "tanggal": "2026-08-22 16:00:00",
+          "suhu": 25,
+          "kelembapan": 54,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 4.8,
+          "awan": 69
+        },
+        {
+          "tanggal": "2026-08-22 19:00:00",
+          "suhu": 21,
+          "kelembapan": 82,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 2.2,
+          "awan": 15
+        },
+        {
+          "tanggal": "2026-08-22 22:00:00",
+          "suhu": 19,
+          "kelembapan": 92,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 3.3,
+          "awan": 53
+        },
+        {
+          "tanggal": "2026-08-23 01:00:00",
+          "suhu": 17,
+          "kelembapan": 96,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 1.6,
+          "awan": 65
+        },
+        {
+          "tanggal": "2026-08-23 04:00:00",
+          "suhu": 16,
+          "kelembapan": 99,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 6,
+          "awan": 97
+        },
+        {
+          "tanggal": "2026-08-23 07:00:00",
+          "suhu": 21,
+          "kelembapan": 77,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 3.8,
+          "awan": 86
+        },
+        {
+          "tanggal": "2026-08-23 10:00:00",
+          "suhu": 27,
+          "kelembapan": 50,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 8.7,
+          "awan": 73
+        },
+        {
+          "tanggal": "2026-08-23 13:00:00",
+          "suhu": 28,
+          "kelembapan": 48,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 8.7,
+          "awan": 85
+        },
+        {
+          "tanggal": "2026-08-23 16:00:00",
+          "suhu": 25,
+          "kelembapan": 55,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 2.4,
+          "awan": 55
+        },
+        {
+          "tanggal": "2026-08-23 19:00:00",
+          "suhu": 21,
+          "kelembapan": 81,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 2.4,
+          "awan": 65
+        },
+        {
+          "tanggal": "2026-08-23 22:00:00",
+          "suhu": 20,
+          "kelembapan": 89,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 3.5,
+          "awan": 68
+        }
+      ]
+    },
+    {
+      "wilayah": "Kabupaten Pangandaran",
+      "code": "32.18.01.2001",
+      "district": "Parigi",
+      "village": "Parigi",
+      "forecast": [
+        {
+          "tanggal": "2026-08-21 15:00:00",
+          "suhu": 27,
+          "kelembapan": 74,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 14.7,
+          "awan": 46
+        },
+        {
+          "tanggal": "2026-08-21 18:00:00",
+          "suhu": 25,
+          "kelembapan": 86,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 11.9,
+          "awan": 99
+        },
+        {
+          "tanggal": "2026-08-21 21:00:00",
+          "suhu": 24,
+          "kelembapan": 93,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 12.4,
+          "awan": 90
+        },
+        {
+          "tanggal": "2026-08-22 00:00:00",
+          "suhu": 24,
+          "kelembapan": 96,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0.2,
+          "angin": 7.5,
+          "awan": 65
+        },
+        {
+          "tanggal": "2026-08-22 03:00:00",
+          "suhu": 23,
+          "kelembapan": 97,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 9.4,
+          "awan": 33
+        },
+        {
+          "tanggal": "2026-08-22 06:00:00",
+          "suhu": 24,
+          "kelembapan": 97,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 8.5,
+          "awan": 56
+        },
+        {
+          "tanggal": "2026-08-22 09:00:00",
+          "suhu": 27,
+          "kelembapan": 78,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 14.9,
+          "awan": 62
+        },
+        {
+          "tanggal": "2026-08-22 12:00:00",
+          "suhu": 28,
+          "kelembapan": 71,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 16.4,
+          "awan": 43
+        },
+        {
+          "tanggal": "2026-08-22 15:00:00",
+          "suhu": 27,
+          "kelembapan": 77,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 16.2,
+          "awan": 25
+        },
+        {
+          "tanggal": "2026-08-22 18:00:00",
+          "suhu": 25,
+          "kelembapan": 85,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 12.9,
+          "awan": 38
+        },
+        {
+          "tanggal": "2026-08-22 21:00:00",
+          "suhu": 25,
+          "kelembapan": 90,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 13.1,
+          "awan": 62
+        },
+        {
+          "tanggal": "2026-08-23 00:00:00",
+          "suhu": 24,
+          "kelembapan": 94,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 11.2,
+          "awan": 66
+        },
+        {
+          "tanggal": "2026-08-23 03:00:00",
+          "suhu": 24,
+          "kelembapan": 95,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 9.5,
+          "awan": 65
+        },
+        {
+          "tanggal": "2026-08-23 06:00:00",
+          "suhu": 24,
+          "kelembapan": 96,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 9.7,
+          "awan": 76
+        },
+        {
+          "tanggal": "2026-08-23 09:00:00",
+          "suhu": 26,
+          "kelembapan": 80,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 9.7,
+          "awan": 92
+        },
+        {
+          "tanggal": "2026-08-23 12:00:00",
+          "suhu": 27,
+          "kelembapan": 76,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 19.1,
+          "awan": 98
+        },
+        {
+          "tanggal": "2026-08-23 15:00:00",
+          "suhu": 26,
+          "kelembapan": 74,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 19.1,
+          "awan": 66
+        },
+        {
+          "tanggal": "2026-08-23 18:00:00",
+          "suhu": 25,
+          "kelembapan": 81,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 13.5,
+          "awan": 98
+        },
+        {
+          "tanggal": "2026-08-23 21:00:00",
+          "suhu": 25,
+          "kelembapan": 83,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 13.5,
+          "awan": 99
+        }
+      ]
+    },
+    {
+      "wilayah": "Kota Bogor",
+      "code": "32.71.01.1001",
+      "district": "Bogor Selatan",
+      "village": "Batu Tulis",
+      "forecast": [
+        {
+          "tanggal": "2026-08-21 15:00:00",
+          "suhu": 30,
+          "kelembapan": 49,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7,
+          "awan": 50
+        },
+        {
+          "tanggal": "2026-08-21 18:00:00",
+          "suhu": 26,
+          "kelembapan": 72,
+          "cuaca": "Hujan Ringan",
+          "hujan": 1.3,
+          "angin": 9.5,
+          "awan": 28
+        },
+        {
+          "tanggal": "2026-08-21 21:00:00",
+          "suhu": 24,
+          "kelembapan": 84,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 2,
+          "awan": 25
+        },
+        {
+          "tanggal": "2026-08-22 00:00:00",
+          "suhu": 22,
+          "kelembapan": 92,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 2.7,
+          "awan": 16
+        },
+        {
+          "tanggal": "2026-08-22 03:00:00",
+          "suhu": 22,
+          "kelembapan": 93,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 2.9,
+          "awan": 42
+        },
+        {
+          "tanggal": "2026-08-22 06:00:00",
+          "suhu": 23,
+          "kelembapan": 84,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 5.7,
+          "awan": 12
+        },
+        {
+          "tanggal": "2026-08-22 09:00:00",
+          "suhu": 29,
+          "kelembapan": 57,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7.1,
+          "awan": 15
+        },
+        {
+          "tanggal": "2026-08-22 12:00:00",
+          "suhu": 32,
+          "kelembapan": 45,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 9.1,
+          "awan": 12
+        },
+        {
+          "tanggal": "2026-08-22 15:00:00",
+          "suhu": 32,
+          "kelembapan": 39,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 4.7,
+          "awan": 10
+        },
+        {
+          "tanggal": "2026-08-22 18:00:00",
+          "suhu": 26,
+          "kelembapan": 73,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 3.4,
+          "awan": 36
+        },
+        {
+          "tanggal": "2026-08-22 21:00:00",
+          "suhu": 24,
+          "kelembapan": 87,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 2.8,
+          "awan": 34
+        },
+        {
+          "tanggal": "2026-08-23 00:00:00",
+          "suhu": 22,
+          "kelembapan": 93,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 3.6,
+          "awan": 38
+        },
+        {
+          "tanggal": "2026-08-23 03:00:00",
+          "suhu": 21,
+          "kelembapan": 92,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 5.8,
+          "awan": 62
+        },
+        {
+          "tanggal": "2026-08-23 06:00:00",
+          "suhu": 23,
+          "kelembapan": 83,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 3.6,
+          "awan": 86
+        },
+        {
+          "tanggal": "2026-08-23 09:00:00",
+          "suhu": 28,
+          "kelembapan": 59,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 3.6,
+          "awan": 80
+        },
+        {
+          "tanggal": "2026-08-23 12:00:00",
+          "suhu": 32,
+          "kelembapan": 46,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 6.2,
+          "awan": 87
+        },
+        {
+          "tanggal": "2026-08-23 15:00:00",
+          "suhu": 32,
+          "kelembapan": 39,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 6.2,
+          "awan": 94
+        },
+        {
+          "tanggal": "2026-08-23 18:00:00",
+          "suhu": 26,
+          "kelembapan": 69,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 4.4,
+          "awan": 66
+        },
+        {
+          "tanggal": "2026-08-23 21:00:00",
+          "suhu": 24,
+          "kelembapan": 81,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 4.4,
+          "awan": 86
+        }
+      ]
+    },
+    {
+      "wilayah": "Kota Sukabumi",
+      "code": "32.72.01.1001",
+      "district": "Gunungpuyuh",
+      "village": "Gunung Puyuh",
+      "forecast": [
+        {
+          "tanggal": "2026-08-21 15:00:00",
+          "suhu": 26,
+          "kelembapan": 60,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 11.2,
+          "awan": 33
+        },
+        {
+          "tanggal": "2026-08-21 18:00:00",
+          "suhu": 22,
+          "kelembapan": 93,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 1.7,
+          "awan": 19
+        },
+        {
+          "tanggal": "2026-08-21 21:00:00",
+          "suhu": 21,
+          "kelembapan": 96,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 0.9,
+          "awan": 63
+        },
+        {
+          "tanggal": "2026-08-22 00:00:00",
+          "suhu": 20,
+          "kelembapan": 95,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 2.8,
+          "awan": 93
+        },
+        {
+          "tanggal": "2026-08-22 03:00:00",
+          "suhu": 20,
+          "kelembapan": 97,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 2.4,
+          "awan": 87
+        },
+        {
+          "tanggal": "2026-08-22 06:00:00",
+          "suhu": 20,
+          "kelembapan": 94,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 3.8,
+          "awan": 46
+        },
+        {
+          "tanggal": "2026-08-22 09:00:00",
+          "suhu": 27,
+          "kelembapan": 57,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 3.4,
+          "awan": 5
+        },
+        {
+          "tanggal": "2026-08-22 12:00:00",
+          "suhu": 29,
+          "kelembapan": 49,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 6.6,
+          "awan": 30
+        },
+        {
+          "tanggal": "2026-08-22 15:00:00",
+          "suhu": 26,
+          "kelembapan": 69,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 10.2,
+          "awan": 46
+        },
+        {
+          "tanggal": "2026-08-22 18:00:00",
+          "suhu": 22,
+          "kelembapan": 93,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 2.9,
+          "awan": 48
+        },
+        {
+          "tanggal": "2026-08-22 21:00:00",
+          "suhu": 21,
+          "kelembapan": 96,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 0.4,
+          "awan": 55
+        },
+        {
+          "tanggal": "2026-08-23 00:00:00",
+          "suhu": 20,
+          "kelembapan": 97,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 1.5,
+          "awan": 99
+        },
+        {
+          "tanggal": "2026-08-23 03:00:00",
+          "suhu": 20,
+          "kelembapan": 98,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 2.8,
+          "awan": 91
+        },
+        {
+          "tanggal": "2026-08-23 06:00:00",
+          "suhu": 20,
+          "kelembapan": 95,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 2.1,
+          "awan": 86
+        },
+        {
+          "tanggal": "2026-08-23 09:00:00",
+          "suhu": 27,
+          "kelembapan": 59,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 2.1,
+          "awan": 84
+        },
+        {
+          "tanggal": "2026-08-23 12:00:00",
+          "suhu": 28,
+          "kelembapan": 55,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 7.7,
+          "awan": 87
+        },
+        {
+          "tanggal": "2026-08-23 15:00:00",
+          "suhu": 25,
+          "kelembapan": 71,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 7.7,
+          "awan": 94
+        },
+        {
+          "tanggal": "2026-08-23 18:00:00",
+          "suhu": 22,
+          "kelembapan": 94,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 5.1,
+          "awan": 91
+        },
+        {
+          "tanggal": "2026-08-23 21:00:00",
+          "suhu": 21,
+          "kelembapan": 94,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 5.1,
+          "awan": 98
+        }
+      ]
+    },
+    {
+      "wilayah": "Kota Bandung",
+      "code": "32.73.01.1001",
+      "district": "Sukasari",
+      "village": "Sukarasa",
+      "forecast": [
+        {
+          "tanggal": "2026-08-21 16:00:00",
+          "suhu": 26,
+          "kelembapan": 52,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 6,
+          "awan": 24
+        },
+        {
+          "tanggal": "2026-08-21 19:00:00",
+          "suhu": 22,
+          "kelembapan": 69,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 4.3,
+          "awan": 5
+        },
+        {
+          "tanggal": "2026-08-21 22:00:00",
+          "suhu": 20,
+          "kelembapan": 84,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 2.2,
+          "awan": 1
+        },
+        {
+          "tanggal": "2026-08-22 01:00:00",
+          "suhu": 19,
+          "kelembapan": 89,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 4.9,
+          "awan": 7
+        },
+        {
+          "tanggal": "2026-08-22 04:00:00",
+          "suhu": 17,
+          "kelembapan": 95,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 4,
+          "awan": 14
+        },
+        {
+          "tanggal": "2026-08-22 07:00:00",
+          "suhu": 22,
+          "kelembapan": 68,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 5.5,
+          "awan": 2
+        },
+        {
+          "tanggal": "2026-08-22 10:00:00",
+          "suhu": 28,
+          "kelembapan": 40,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 5.6,
+          "awan": 8
+        },
+        {
+          "tanggal": "2026-08-22 13:00:00",
+          "suhu": 29,
+          "kelembapan": 44,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7.6,
+          "awan": 30
+        },
+        {
+          "tanggal": "2026-08-22 16:00:00",
+          "suhu": 27,
+          "kelembapan": 50,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 4.8,
+          "awan": 63
+        },
+        {
+          "tanggal": "2026-08-22 19:00:00",
+          "suhu": 22,
+          "kelembapan": 80,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 2.2,
+          "awan": 15
+        },
+        {
+          "tanggal": "2026-08-22 22:00:00",
+          "suhu": 20,
+          "kelembapan": 91,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 3.3,
+          "awan": 40
+        },
+        {
+          "tanggal": "2026-08-23 01:00:00",
+          "suhu": 18,
+          "kelembapan": 96,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 1.6,
+          "awan": 66
+        },
+        {
+          "tanggal": "2026-08-23 04:00:00",
+          "suhu": 16,
+          "kelembapan": 99,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 6,
+          "awan": 98
+        },
+        {
+          "tanggal": "2026-08-23 07:00:00",
+          "suhu": 22,
+          "kelembapan": 76,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 3.8,
+          "awan": 86
+        },
+        {
+          "tanggal": "2026-08-23 10:00:00",
+          "suhu": 28,
+          "kelembapan": 49,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 8.7,
+          "awan": 74
+        },
+        {
+          "tanggal": "2026-08-23 13:00:00",
+          "suhu": 29,
+          "kelembapan": 47,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 8.7,
+          "awan": 84
+        },
+        {
+          "tanggal": "2026-08-23 16:00:00",
+          "suhu": 27,
+          "kelembapan": 52,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 2.4,
+          "awan": 59
+        },
+        {
+          "tanggal": "2026-08-23 19:00:00",
+          "suhu": 23,
+          "kelembapan": 80,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 2.4,
+          "awan": 62
+        },
+        {
+          "tanggal": "2026-08-23 22:00:00",
+          "suhu": 21,
+          "kelembapan": 87,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 3.5,
+          "awan": 70
+        }
+      ]
+    },
+    {
+      "wilayah": "Kota Cirebon",
+      "code": "32.74.01.1001",
+      "district": "Kejaksan",
+      "village": "Kejaksan",
+      "forecast": [
+        {
+          "tanggal": "2026-08-21 15:00:00",
+          "suhu": 29,
+          "kelembapan": 61,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 18,
+          "awan": 0
+        },
+        {
+          "tanggal": "2026-08-21 18:00:00",
+          "suhu": 27,
+          "kelembapan": 73,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 10.3,
+          "awan": 7
+        },
+        {
+          "tanggal": "2026-08-21 21:00:00",
+          "suhu": 26,
+          "kelembapan": 73,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 12,
+          "awan": 14
+        },
+        {
+          "tanggal": "2026-08-22 00:00:00",
+          "suhu": 25,
+          "kelembapan": 80,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 13.8,
+          "awan": 6
+        },
+        {
+          "tanggal": "2026-08-22 03:00:00",
+          "suhu": 24,
+          "kelembapan": 81,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 15.5,
+          "awan": 27
+        },
+        {
+          "tanggal": "2026-08-22 06:00:00",
+          "suhu": 26,
+          "kelembapan": 73,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 14.8,
+          "awan": 18
+        },
+        {
+          "tanggal": "2026-08-22 09:00:00",
+          "suhu": 31,
+          "kelembapan": 52,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 11.6,
+          "awan": 3
+        },
+        {
+          "tanggal": "2026-08-22 12:00:00",
+          "suhu": 31,
+          "kelembapan": 57,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 24,
+          "awan": 6
+        },
+        {
+          "tanggal": "2026-08-22 15:00:00",
+          "suhu": 29,
+          "kelembapan": 62,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 18.1,
+          "awan": 17
+        },
+        {
+          "tanggal": "2026-08-22 18:00:00",
+          "suhu": 28,
+          "kelembapan": 73,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 13.1,
+          "awan": 28
+        },
+        {
+          "tanggal": "2026-08-22 21:00:00",
+          "suhu": 26,
+          "kelembapan": 75,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 17.1,
+          "awan": 9
+        },
+        {
+          "tanggal": "2026-08-23 00:00:00",
+          "suhu": 25,
+          "kelembapan": 80,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 16.8,
+          "awan": 11
+        },
+        {
+          "tanggal": "2026-08-23 03:00:00",
+          "suhu": 24,
+          "kelembapan": 84,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 14.3,
+          "awan": 14
+        },
+        {
+          "tanggal": "2026-08-23 06:00:00",
+          "suhu": 26,
+          "kelembapan": 73,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 14.3,
+          "awan": 91
+        },
+        {
+          "tanggal": "2026-08-23 09:00:00",
+          "suhu": 31,
+          "kelembapan": 53,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 14.3,
+          "awan": 78
+        },
+        {
+          "tanggal": "2026-08-23 12:00:00",
+          "suhu": 31,
+          "kelembapan": 59,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 23.2,
+          "awan": 54
+        },
+        {
+          "tanggal": "2026-08-23 15:00:00",
+          "suhu": 30,
+          "kelembapan": 66,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 23.2,
+          "awan": 41
+        },
+        {
+          "tanggal": "2026-08-23 18:00:00",
+          "suhu": 28,
+          "kelembapan": 71,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 13.5,
+          "awan": 38
+        },
+        {
+          "tanggal": "2026-08-23 21:00:00",
+          "suhu": 27,
+          "kelembapan": 72,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 13.5,
+          "awan": 40
+        }
+      ]
+    },
+    {
+      "wilayah": "Kota Bekasi",
+      "code": "32.75.01.1001",
+      "district": "Bekasi Timur",
+      "village": "Bekasijaya",
+      "forecast": [
+        {
+          "tanggal": "2026-08-21 15:00:00",
+          "suhu": 31,
+          "kelembapan": 52,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 12.7,
+          "awan": 20
+        },
+        {
+          "tanggal": "2026-08-21 18:00:00",
+          "suhu": 27,
+          "kelembapan": 71,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7.6,
+          "awan": 1
+        },
+        {
+          "tanggal": "2026-08-21 21:00:00",
+          "suhu": 26,
+          "kelembapan": 80,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7.6,
+          "awan": 0
+        },
+        {
+          "tanggal": "2026-08-22 00:00:00",
+          "suhu": 25,
+          "kelembapan": 85,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 5.1,
+          "awan": 0
+        },
+        {
+          "tanggal": "2026-08-22 03:00:00",
+          "suhu": 24,
+          "kelembapan": 84,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 5.5,
+          "awan": 0
+        },
+        {
+          "tanggal": "2026-08-22 06:00:00",
+          "suhu": 25,
+          "kelembapan": 79,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 5.4,
+          "awan": 0
+        },
+        {
+          "tanggal": "2026-08-22 09:00:00",
+          "suhu": 31,
+          "kelembapan": 52,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 8.3,
+          "awan": 0
+        },
+        {
+          "tanggal": "2026-08-22 12:00:00",
+          "suhu": 34,
+          "kelembapan": 41,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 8,
+          "awan": 3
+        },
+        {
+          "tanggal": "2026-08-22 15:00:00",
+          "suhu": 32,
+          "kelembapan": 50,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 14.2,
+          "awan": 8
+        },
+        {
+          "tanggal": "2026-08-22 18:00:00",
+          "suhu": 28,
+          "kelembapan": 72,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7.1,
+          "awan": 2
+        },
+        {
+          "tanggal": "2026-08-22 21:00:00",
+          "suhu": 26,
+          "kelembapan": 79,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 5.3,
+          "awan": 54
+        },
+        {
+          "tanggal": "2026-08-23 00:00:00",
+          "suhu": 26,
+          "kelembapan": 84,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 3.5,
+          "awan": 1
+        },
+        {
+          "tanggal": "2026-08-23 03:00:00",
+          "suhu": 25,
+          "kelembapan": 87,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 2.8,
+          "awan": 3
+        },
+        {
+          "tanggal": "2026-08-23 06:00:00",
+          "suhu": 26,
+          "kelembapan": 81,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 4.8,
+          "awan": 57
+        },
+        {
+          "tanggal": "2026-08-23 09:00:00",
+          "suhu": 32,
+          "kelembapan": 52,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 4.8,
+          "awan": 90
+        },
+        {
+          "tanggal": "2026-08-23 12:00:00",
+          "suhu": 35,
+          "kelembapan": 40,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 6.3,
+          "awan": 95
+        },
+        {
+          "tanggal": "2026-08-23 15:00:00",
+          "suhu": 32,
+          "kelembapan": 51,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 6.3,
+          "awan": 94
+        },
+        {
+          "tanggal": "2026-08-23 18:00:00",
+          "suhu": 28,
+          "kelembapan": 73,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 8.6,
+          "awan": 67
+        },
+        {
+          "tanggal": "2026-08-23 21:00:00",
+          "suhu": 27,
+          "kelembapan": 76,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 8.6,
+          "awan": 67
+        }
+      ]
+    },
+    {
+      "wilayah": "Kota Depok",
+      "code": "32.76.01.1006",
+      "district": "Pancoran Mas",
+      "village": "Depok",
+      "forecast": [
+        {
+          "tanggal": "2026-08-21 16:00:00",
+          "suhu": 31,
+          "kelembapan": 51,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 9.3,
+          "awan": 40
+        },
+        {
+          "tanggal": "2026-08-21 19:00:00",
+          "suhu": 27,
+          "kelembapan": 67,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 12.3,
+          "awan": 17
+        },
+        {
+          "tanggal": "2026-08-21 22:00:00",
+          "suhu": 26,
+          "kelembapan": 76,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 6.8,
+          "awan": 5
+        },
+        {
+          "tanggal": "2026-08-22 01:00:00",
+          "suhu": 25,
+          "kelembapan": 79,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 5.7,
+          "awan": 1
+        },
+        {
+          "tanggal": "2026-08-22 04:00:00",
+          "suhu": 24,
+          "kelembapan": 82,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 4,
+          "awan": 13
+        },
+        {
+          "tanggal": "2026-08-22 07:00:00",
+          "suhu": 27,
+          "kelembapan": 68,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 4.2,
+          "awan": 2
+        },
+        {
+          "tanggal": "2026-08-22 10:00:00",
+          "suhu": 32,
+          "kelembapan": 46,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 4.9,
+          "awan": 15
+        },
+        {
+          "tanggal": "2026-08-22 13:00:00",
+          "suhu": 35,
+          "kelembapan": 36,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 8.1,
+          "awan": 3
+        },
+        {
+          "tanggal": "2026-08-22 16:00:00",
+          "suhu": 32,
+          "kelembapan": 50,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 10.6,
+          "awan": 34
+        },
+        {
+          "tanggal": "2026-08-22 19:00:00",
+          "suhu": 28,
+          "kelembapan": 66,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 6.4,
+          "awan": 56
+        },
+        {
+          "tanggal": "2026-08-22 22:00:00",
+          "suhu": 27,
+          "kelembapan": 74,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 5.4,
+          "awan": 24
+        },
+        {
+          "tanggal": "2026-08-23 01:00:00",
+          "suhu": 25,
+          "kelembapan": 84,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 3.6,
+          "awan": 57
+        },
+        {
+          "tanggal": "2026-08-23 04:00:00",
+          "suhu": 24,
+          "kelembapan": 89,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 1.6,
+          "awan": 11
+        },
+        {
+          "tanggal": "2026-08-23 07:00:00",
+          "suhu": 27,
+          "kelembapan": 73,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 4.6,
+          "awan": 86
+        },
+        {
+          "tanggal": "2026-08-23 10:00:00",
+          "suhu": 33,
+          "kelembapan": 47,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 3.6,
+          "awan": 92
+        },
+        {
+          "tanggal": "2026-08-23 13:00:00",
+          "suhu": 35,
+          "kelembapan": 35,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 3.6,
+          "awan": 100
+        },
+        {
+          "tanggal": "2026-08-23 16:00:00",
+          "suhu": 31,
+          "kelembapan": 54,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 7,
+          "awan": 88
+        },
+        {
+          "tanggal": "2026-08-23 19:00:00",
+          "suhu": 28,
+          "kelembapan": 73,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 7,
+          "awan": 87
+        },
+        {
+          "tanggal": "2026-08-23 22:00:00",
+          "suhu": 27,
+          "kelembapan": 77,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 0.1,
+          "awan": 74
+        }
+      ]
+    },
+    {
+      "wilayah": "Kota Cimahi",
+      "code": "32.77.01.1001",
+      "district": "Cimahi Selatan",
+      "village": "Melong",
+      "forecast": [
+        {
+          "tanggal": "2026-08-21 15:00:00",
+          "suhu": 29,
+          "kelembapan": 45,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 6,
+          "awan": 24
+        },
+        {
+          "tanggal": "2026-08-21 18:00:00",
+          "suhu": 25,
+          "kelembapan": 61,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 4.3,
+          "awan": 8
+        },
+        {
+          "tanggal": "2026-08-21 21:00:00",
+          "suhu": 21,
+          "kelembapan": 81,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 2.2,
+          "awan": 1
+        },
+        {
+          "tanggal": "2026-08-22 00:00:00",
+          "suhu": 20,
+          "kelembapan": 86,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 4.9,
+          "awan": 19
+        },
+        {
+          "tanggal": "2026-08-22 03:00:00",
+          "suhu": 18,
+          "kelembapan": 93,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 4,
+          "awan": 26
+        },
+        {
+          "tanggal": "2026-08-22 06:00:00",
+          "suhu": 19,
+          "kelembapan": 84,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 5.5,
+          "awan": 19
+        },
+        {
+          "tanggal": "2026-08-22 09:00:00",
+          "suhu": 27,
+          "kelembapan": 43,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 5.6,
+          "awan": 1
+        },
+        {
+          "tanggal": "2026-08-22 12:00:00",
+          "suhu": 31,
+          "kelembapan": 36,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7.6,
+          "awan": 26
+        },
+        {
+          "tanggal": "2026-08-22 15:00:00",
+          "suhu": 29,
+          "kelembapan": 44,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 4.8,
+          "awan": 22
+        },
+        {
+          "tanggal": "2026-08-22 18:00:00",
+          "suhu": 24,
+          "kelembapan": 68,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 2.2,
+          "awan": 10
+        },
+        {
+          "tanggal": "2026-08-22 21:00:00",
+          "suhu": 22,
+          "kelembapan": 87,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 3.3,
+          "awan": 7
+        },
+        {
+          "tanggal": "2026-08-23 00:00:00",
+          "suhu": 20,
+          "kelembapan": 92,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 1.6,
+          "awan": 30
+        },
+        {
+          "tanggal": "2026-08-23 03:00:00",
+          "suhu": 17,
+          "kelembapan": 98,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 6,
+          "awan": 87
+        },
+        {
+          "tanggal": "2026-08-23 06:00:00",
+          "suhu": 19,
+          "kelembapan": 88,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 3.8,
+          "awan": 88
+        },
+        {
+          "tanggal": "2026-08-23 09:00:00",
+          "suhu": 27,
+          "kelembapan": 53,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 3.8,
+          "awan": 74
+        },
+        {
+          "tanggal": "2026-08-23 12:00:00",
+          "suhu": 30,
+          "kelembapan": 46,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 8.7,
+          "awan": 67
+        },
+        {
+          "tanggal": "2026-08-23 15:00:00",
+          "suhu": 29,
+          "kelembapan": 45,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 8.7,
+          "awan": 87
+        },
+        {
+          "tanggal": "2026-08-23 18:00:00",
+          "suhu": 24,
+          "kelembapan": 70,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 2.4,
+          "awan": 39
+        },
+        {
+          "tanggal": "2026-08-23 21:00:00",
+          "suhu": 22,
+          "kelembapan": 83,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 2.4,
+          "awan": 79
+        }
+      ]
+    },
+    {
+      "wilayah": "Kota Tasikmalaya",
+      "code": "32.78.01.1001",
+      "district": "Cihideung",
+      "village": "Yudanagara",
+      "forecast": [
+        {
+          "tanggal": "2026-08-21 15:00:00",
+          "suhu": 29,
+          "kelembapan": 53,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 8.5,
+          "awan": 12
+        },
+        {
+          "tanggal": "2026-08-21 18:00:00",
+          "suhu": 23,
+          "kelembapan": 92,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 2.4,
+          "awan": 100
+        },
+        {
+          "tanggal": "2026-08-21 21:00:00",
+          "suhu": 22,
+          "kelembapan": 96,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 2.9,
+          "awan": 100
+        },
+        {
+          "tanggal": "2026-08-22 00:00:00",
+          "suhu": 22,
+          "kelembapan": 98,
+          "cuaca": "Berawan",
+          "hujan": 0.3,
+          "angin": 3.8,
+          "awan": 99
+        },
+        {
+          "tanggal": "2026-08-22 03:00:00",
+          "suhu": 21,
+          "kelembapan": 99,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 1.8,
+          "awan": 99
+        },
+        {
+          "tanggal": "2026-08-22 06:00:00",
+          "suhu": 21,
+          "kelembapan": 97,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 3.5,
+          "awan": 67
+        },
+        {
+          "tanggal": "2026-08-22 09:00:00",
+          "suhu": 26,
+          "kelembapan": 71,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 5.2,
+          "awan": 47
+        },
+        {
+          "tanggal": "2026-08-22 12:00:00",
+          "suhu": 29,
+          "kelembapan": 51,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7.4,
+          "awan": 32
+        },
+        {
+          "tanggal": "2026-08-22 15:00:00",
+          "suhu": 28,
+          "kelembapan": 58,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 8.7,
+          "awan": 51
+        },
+        {
+          "tanggal": "2026-08-22 18:00:00",
+          "suhu": 23,
+          "kelembapan": 92,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 6,
+          "awan": 97
+        },
+        {
+          "tanggal": "2026-08-22 21:00:00",
+          "suhu": 22,
+          "kelembapan": 97,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 3.5,
+          "awan": 100
+        },
+        {
+          "tanggal": "2026-08-23 00:00:00",
+          "suhu": 22,
+          "kelembapan": 98,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 3.3,
+          "awan": 95
+        },
+        {
+          "tanggal": "2026-08-23 03:00:00",
+          "suhu": 21,
+          "kelembapan": 99,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 2.9,
+          "awan": 99
+        },
+        {
+          "tanggal": "2026-08-23 06:00:00",
+          "suhu": 21,
+          "kelembapan": 97,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 2.2,
+          "awan": 98
+        },
+        {
+          "tanggal": "2026-08-23 09:00:00",
+          "suhu": 25,
+          "kelembapan": 77,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 2.2,
+          "awan": 97
+        },
+        {
+          "tanggal": "2026-08-23 12:00:00",
+          "suhu": 28,
+          "kelembapan": 59,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 6.6,
+          "awan": 79
+        },
+        {
+          "tanggal": "2026-08-23 15:00:00",
+          "suhu": 26,
+          "kelembapan": 73,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 6.6,
+          "awan": 69
+        },
+        {
+          "tanggal": "2026-08-23 18:00:00",
+          "suhu": 22,
+          "kelembapan": 92,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 5.1,
+          "awan": 97
+        },
+        {
+          "tanggal": "2026-08-23 21:00:00",
+          "suhu": 22,
+          "kelembapan": 97,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 5.1,
+          "awan": 100
+        }
+      ]
+    },
+    {
+      "wilayah": "Kota Banjar",
+      "code": "32.79.01.1001",
+      "district": "Banjar",
+      "village": "Banjar",
+      "forecast": [
+        {
+          "tanggal": "2026-08-21 15:00:00",
+          "suhu": 29,
+          "kelembapan": 69,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 13.7,
+          "awan": 29
+        },
+        {
+          "tanggal": "2026-08-21 18:00:00",
+          "suhu": 25,
+          "kelembapan": 83,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 7.4,
+          "awan": 99
+        },
+        {
+          "tanggal": "2026-08-21 21:00:00",
+          "suhu": 24,
+          "kelembapan": 88,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 6,
+          "awan": 86
+        },
+        {
+          "tanggal": "2026-08-22 00:00:00",
+          "suhu": 23,
+          "kelembapan": 94,
+          "cuaca": "Cerah",
+          "hujan": 0.1,
+          "angin": 3.8,
+          "awan": 41
+        },
+        {
+          "tanggal": "2026-08-22 03:00:00",
+          "suhu": 23,
+          "kelembapan": 96,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 2.7,
+          "awan": 63
+        },
+        {
+          "tanggal": "2026-08-22 06:00:00",
+          "suhu": 24,
+          "kelembapan": 93,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 1.7,
+          "awan": 45
+        },
+        {
+          "tanggal": "2026-08-22 09:00:00",
+          "suhu": 27,
+          "kelembapan": 73,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 5.6,
+          "awan": 54
+        },
+        {
+          "tanggal": "2026-08-22 12:00:00",
+          "suhu": 30,
+          "kelembapan": 60,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 7.4,
+          "awan": 45
+        },
+        {
+          "tanggal": "2026-08-22 15:00:00",
+          "suhu": 28,
+          "kelembapan": 67,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 11.8,
+          "awan": 42
+        },
+        {
+          "tanggal": "2026-08-22 18:00:00",
+          "suhu": 25,
+          "kelembapan": 84,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 6.1,
+          "awan": 93
+        },
+        {
+          "tanggal": "2026-08-22 21:00:00",
+          "suhu": 24,
+          "kelembapan": 89,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 3.9,
+          "awan": 73
+        },
+        {
+          "tanggal": "2026-08-23 00:00:00",
+          "suhu": 24,
+          "kelembapan": 92,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 4.2,
+          "awan": 48
+        },
+        {
+          "tanggal": "2026-08-23 03:00:00",
+          "suhu": 23,
+          "kelembapan": 94,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 3.3,
+          "awan": 86
+        },
+        {
+          "tanggal": "2026-08-23 06:00:00",
+          "suhu": 24,
+          "kelembapan": 91,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 3.5,
+          "awan": 86
+        },
+        {
+          "tanggal": "2026-08-23 09:00:00",
+          "suhu": 27,
+          "kelembapan": 76,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 3.5,
+          "awan": 92
+        },
+        {
+          "tanggal": "2026-08-23 12:00:00",
+          "suhu": 29,
+          "kelembapan": 67,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 9.6,
+          "awan": 88
+        },
+        {
+          "tanggal": "2026-08-23 15:00:00",
+          "suhu": 27,
+          "kelembapan": 72,
+          "cuaca": "Cerah",
+          "hujan": 0,
+          "angin": 9.6,
+          "awan": 32
+        },
+        {
+          "tanggal": "2026-08-23 18:00:00",
+          "suhu": 25,
+          "kelembapan": 80,
+          "cuaca": "Cerah Berawan",
+          "hujan": 0,
+          "angin": 7.4,
+          "awan": 66
+        },
+        {
+          "tanggal": "2026-08-23 21:00:00",
+          "suhu": 24,
+          "kelembapan": 84,
+          "cuaca": "Berawan",
+          "hujan": 0,
+          "angin": 7.4,
+          "awan": 99
+        }
+      ]
+    }
+  ],
+  "rata_rata_jawa_barat": [
+    {
+      "tanggal": "2026-08-21 15:00:00",
+      "suhu_rata_rata": 28.61,
+      "kelembapan_rata_rata": 57.17,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 12.53,
+      "awan_rata_rata": 23.33
+    },
+    {
+      "tanggal": "2026-08-21 16:00:00",
+      "suhu_rata_rata": 27.22,
+      "kelembapan_rata_rata": 58.0,
+      "hujan_rata_rata": 0.07,
+      "angin_rata_rata": 9.12,
+      "awan_rata_rata": 27.22
+    },
+    {
+      "tanggal": "2026-08-21 18:00:00",
+      "suhu_rata_rata": 24.94,
+      "kelembapan_rata_rata": 76.61,
+      "hujan_rata_rata": 0.07,
+      "angin_rata_rata": 7.12,
+      "awan_rata_rata": 31.28
+    },
+    {
+      "tanggal": "2026-08-21 19:00:00",
+      "suhu_rata_rata": 23.44,
+      "kelembapan_rata_rata": 77.56,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 7.11,
+      "awan_rata_rata": 27.22
+    },
+    {
+      "tanggal": "2026-08-21 21:00:00",
+      "suhu_rata_rata": 23.56,
+      "kelembapan_rata_rata": 84.06,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 6.46,
+      "awan_rata_rata": 44.11
+    },
+    {
+      "tanggal": "2026-08-21 22:00:00",
+      "suhu_rata_rata": 22.22,
+      "kelembapan_rata_rata": 85.44,
+      "hujan_rata_rata": 0.02,
+      "angin_rata_rata": 4.48,
+      "awan_rata_rata": 22.67
+    },
+    {
+      "tanggal": "2026-08-22 00:00:00",
+      "suhu_rata_rata": 22.61,
+      "kelembapan_rata_rata": 88.94,
+      "hujan_rata_rata": 0.05,
+      "angin_rata_rata": 6.27,
+      "awan_rata_rata": 33.89
+    },
+    {
+      "tanggal": "2026-08-22 01:00:00",
+      "suhu_rata_rata": 21.33,
+      "kelembapan_rata_rata": 88.67,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 5.23,
+      "awan_rata_rata": 30.0
+    },
+    {
+      "tanggal": "2026-08-22 03:00:00",
+      "suhu_rata_rata": 21.83,
+      "kelembapan_rata_rata": 90.39,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 6.45,
+      "awan_rata_rata": 42.0
+    },
+    {
+      "tanggal": "2026-08-22 04:00:00",
+      "suhu_rata_rata": 20.44,
+      "kelembapan_rata_rata": 91.0,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 4.64,
+      "awan_rata_rata": 27.89
+    },
+    {
+      "tanggal": "2026-08-22 06:00:00",
+      "suhu_rata_rata": 22.78,
+      "kelembapan_rata_rata": 85.72,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 7.15,
+      "awan_rata_rata": 30.72
+    },
+    {
+      "tanggal": "2026-08-22 07:00:00",
+      "suhu_rata_rata": 23.78,
+      "kelembapan_rata_rata": 73.44,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 5.12,
+      "awan_rata_rata": 17.0
+    },
+    {
+      "tanggal": "2026-08-22 09:00:00",
+      "suhu_rata_rata": 28.11,
+      "kelembapan_rata_rata": 58.5,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 8.16,
+      "awan_rata_rata": 21.56
+    },
+    {
+      "tanggal": "2026-08-22 10:00:00",
+      "suhu_rata_rata": 29.11,
+      "kelembapan_rata_rata": 48.89,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 6.26,
+      "awan_rata_rata": 13.89
+    },
+    {
+      "tanggal": "2026-08-22 12:00:00",
+      "suhu_rata_rata": 30.67,
+      "kelembapan_rata_rata": 49.83,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 10.79,
+      "awan_rata_rata": 21.44
+    },
+    {
+      "tanggal": "2026-08-22 13:00:00",
+      "suhu_rata_rata": 30.67,
+      "kelembapan_rata_rata": 45.0,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 8.39,
+      "awan_rata_rata": 16.22
+    },
+    {
+      "tanggal": "2026-08-22 15:00:00",
+      "suhu_rata_rata": 28.89,
+      "kelembapan_rata_rata": 57.39,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 11.98,
+      "awan_rata_rata": 25.33
+    },
+    {
+      "tanggal": "2026-08-22 16:00:00",
+      "suhu_rata_rata": 27.78,
+      "kelembapan_rata_rata": 57.0,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 8.22,
+      "awan_rata_rata": 38.78
+    },
+    {
+      "tanggal": "2026-08-22 18:00:00",
+      "suhu_rata_rata": 25.11,
+      "kelembapan_rata_rata": 78.61,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 7.46,
+      "awan_rata_rata": 36.67
+    },
+    {
+      "tanggal": "2026-08-22 19:00:00",
+      "suhu_rata_rata": 23.67,
+      "kelembapan_rata_rata": 80.22,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 5.3,
+      "awan_rata_rata": 40.11
+    },
+    {
+      "tanggal": "2026-08-22 21:00:00",
+      "suhu_rata_rata": 23.72,
+      "kelembapan_rata_rata": 85.39,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 6.52,
+      "awan_rata_rata": 43.67
+    },
+    {
+      "tanggal": "2026-08-22 22:00:00",
+      "suhu_rata_rata": 22.56,
+      "kelembapan_rata_rata": 86.44,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 4.13,
+      "awan_rata_rata": 45.11
+    },
+    {
+      "tanggal": "2026-08-23 00:00:00",
+      "suhu_rata_rata": 22.78,
+      "kelembapan_rata_rata": 89.44,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 6.07,
+      "awan_rata_rata": 41.11
+    },
+    {
+      "tanggal": "2026-08-23 01:00:00",
+      "suhu_rata_rata": 21.22,
+      "kelembapan_rata_rata": 91.44,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 3.73,
+      "awan_rata_rata": 58.67
+    },
+    {
+      "tanggal": "2026-08-23 03:00:00",
+      "suhu_rata_rata": 21.83,
+      "kelembapan_rata_rata": 91.89,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 6.16,
+      "awan_rata_rata": 50.72
+    },
+    {
+      "tanggal": "2026-08-23 04:00:00",
+      "suhu_rata_rata": 20.33,
+      "kelembapan_rata_rata": 93.33,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 4.62,
+      "awan_rata_rata": 56.67
+    },
+    {
+      "tanggal": "2026-08-23 06:00:00",
+      "suhu_rata_rata": 22.89,
+      "kelembapan_rata_rata": 86.33,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 6.12,
+      "awan_rata_rata": 77.33
+    },
+    {
+      "tanggal": "2026-08-23 07:00:00",
+      "suhu_rata_rata": 23.89,
+      "kelembapan_rata_rata": 77.0,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 4.64,
+      "awan_rata_rata": 87.89
+    },
+    {
+      "tanggal": "2026-08-23 09:00:00",
+      "suhu_rata_rata": 28.0,
+      "kelembapan_rata_rata": 61.06,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 6.12,
+      "awan_rata_rata": 82.0
+    },
+    {
+      "tanggal": "2026-08-23 10:00:00",
+      "suhu_rata_rata": 29.11,
+      "kelembapan_rata_rata": 52.56,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 7.29,
+      "awan_rata_rata": 77.0
+    },
+    {
+      "tanggal": "2026-08-23 12:00:00",
+      "suhu_rata_rata": 30.22,
+      "kelembapan_rata_rata": 53.39,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 10.63,
+      "awan_rata_rata": 73.94
+    },
+    {
+      "tanggal": "2026-08-23 13:00:00",
+      "suhu_rata_rata": 30.89,
+      "kelembapan_rata_rata": 44.78,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 7.29,
+      "awan_rata_rata": 83.22
+    },
+    {
+      "tanggal": "2026-08-23 15:00:00",
+      "suhu_rata_rata": 28.61,
+      "kelembapan_rata_rata": 60.0,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 10.63,
+      "awan_rata_rata": 75.17
+    },
+    {
+      "tanggal": "2026-08-23 16:00:00",
+      "suhu_rata_rata": 27.67,
+      "kelembapan_rata_rata": 59.67,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 6.64,
+      "awan_rata_rata": 66.56
+    },
+    {
+      "tanggal": "2026-08-23 18:00:00",
+      "suhu_rata_rata": 24.94,
+      "kelembapan_rata_rata": 78.39,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 8.86,
+      "awan_rata_rata": 69.56
+    },
+    {
+      "tanggal": "2026-08-23 19:00:00",
+      "suhu_rata_rata": 24.0,
+      "kelembapan_rata_rata": 80.78,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 6.64,
+      "awan_rata_rata": 73.89
+    },
+    {
+      "tanggal": "2026-08-23 21:00:00",
+      "suhu_rata_rata": 24.0,
+      "kelembapan_rata_rata": 83.28,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 8.86,
+      "awan_rata_rata": 78.06
+    },
+    {
+      "tanggal": "2026-08-23 22:00:00",
+      "suhu_rata_rata": 23.0,
+      "kelembapan_rata_rata": 85.78,
+      "hujan_rata_rata": 0.0,
+      "angin_rata_rata": 4.22,
+      "awan_rata_rata": 74.67
+    }
+  ]
+}

@@ -3,11 +3,12 @@
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import { 
-    LayoutDashboard, 
-    LineChart, 
-    BarChart3, 
-    Sparkles, 
+import {
+    LayoutDashboard,
+    LineChart,
+    BarChart3,
+    Star,
+    CloudSun,
     Menu,
     X
 } from 'lucide-react'
@@ -35,7 +36,12 @@ export default function DashboardSidebar() {
         {
             name: 'Prediksi AI',
             href: '/dashboard/prediksi-ai',
-            icon: Sparkles
+            icon: Star
+        },
+        {
+            name: 'Prediksi Cuaca',
+            href: '/dashboard/prediksi-cuaca',
+            icon: CloudSun
         }
     ]
 
@@ -43,7 +49,7 @@ export default function DashboardSidebar() {
         setMobileDrawerOpen(false)
     }, [pathname])
 
-    const currentActive = sidebarLinks.find(link => 
+    const currentActive = sidebarLinks.find(link =>
         link.href === '/dashboard' ? pathname === '/dashboard' : pathname === link.href
     ) || sidebarLinks[0]
 
@@ -87,11 +93,10 @@ export default function DashboardSidebar() {
                                     href={link.href}
                                     prefetch={true}
                                     onClick={() => setMobileDrawerOpen(false)}
-                                    className={`flex items-center justify-between px-3 py-2.5 rounded-lg text-xs font-medium transition ${
-                                        isActive
+                                    className={`flex items-center justify-between px-3 py-2.5 rounded-lg text-xs font-medium transition ${isActive
                                             ? 'bg-green-50 text-green-700 font-semibold'
                                             : 'text-slate-700 hover:bg-slate-50'
-                                    }`}
+                                        }`}
                                 >
                                     <div className="flex items-center gap-2.5">
                                         <Icon size={16} className={isActive ? 'text-green-600' : 'text-slate-400'} />
@@ -136,11 +141,10 @@ export default function DashboardSidebar() {
                                 key={link.name}
                                 href={link.href}
                                 prefetch={true}
-                                className={`relative flex items-center gap-3 px-3 py-2.5 rounded-md text-sm transition ${
-                                    isActive
+                                className={`relative flex items-center gap-3 px-3 py-2.5 rounded-md text-sm transition ${isActive
                                         ? 'bg-slate-100 text-slate-800 font-medium'
                                         : 'text-slate-500 hover:bg-slate-50'
-                                }`}
+                                    }`}
                             >
                                 <Icon size={16} className={isActive ? 'text-green-600' : 'text-slate-400'} />
                                 <span>{link.name}</span>
