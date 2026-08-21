@@ -96,7 +96,7 @@ export default function PredictionPage() {
                     Perkiraan pergerakan harga komoditas pangan berdasarkan histori pergerakan harga.
                 </p>
                 <p className="text-xs text-slate-400 mt-0.5">
-                    Sumber data: Badan Pangan
+                    Sumber data: Dashboard Jabar Harga Pangan Provinsi Jawa Barat.
                 </p>
             </div>
 

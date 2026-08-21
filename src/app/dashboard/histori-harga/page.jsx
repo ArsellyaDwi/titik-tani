@@ -66,7 +66,7 @@ export default function HistoryPage() {
                     Catatan rekaman pergerakan 96 data harga harian komoditas pangan sentra Jawa Barat (13 - 20 Agustus 2026).
                 </p>
                 <p className="text-[11px] sm:text-xs text-slate-400 mt-0.5">
-                    Sumber data: Badan Pangan & Sentra Pasar Jawa Barat
+                    Sumber data: Dashboard Jabar Harga Pangan Provinsi Jawa Barat.
                 </p>
             </div>
 

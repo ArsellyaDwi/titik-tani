@@ -88,7 +88,7 @@ export default function ComparisonPage() {
                     Komparasi harga dan status pasar 12 komoditas pangan sentra Jawa Barat.
                 </p>
                 <p className="text-[11px] sm:text-xs text-slate-400 mt-0.5">
-                    Sumber data: Badan Pangan & Sentra Jawa Barat
+                    Sumber data: Dashboard Jabar Harga Pangan Provinsi Jawa Barat.
                 </p>
             </div>
 

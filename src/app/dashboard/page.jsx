@@ -309,7 +309,8 @@ function DashboardAnalisisContent() {
                     Pantau pergerakan harga dan tren 12 komoditas pangan sentra Jawa Barat.
                 </p>
                 <p className="text-[11px] sm:text-xs text-slate-400 mt-0.5">
-                    Sumber data: Badan Pangan & Sentra Pasar Jawa Barat
+                    Sumber data: Dashboard Jabar Harga Pangan Provinsi Jawa Barat.
+
                 </p>
             </div>
 
@@ -569,109 +570,6 @@ function DashboardAnalisisContent() {
                         </div>
                     )}
                 </div>
-            </div>
-
-            {/* Section Prediksi AI */}
-            <div className="border border-slate-200 rounded-lg p-4 sm:p-5 bg-white min-w-0">
-                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-slate-100">
-                    <div>
-                        <h2 className="text-base font-semibold text-slate-800">
-                            Prediksi Harga (3, 6, 8 Hari)
-                        </h2>
-                        <p className="text-xs text-slate-500 mt-0.5">
-                            Perkirakan pergerakan harga komoditas Jawa Barat berdasarkan data tren historis.
-                        </p>
-                    </div>
-
-                    {/* Controls */}
-                    <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
-                        <div className="flex items-center gap-1 border border-slate-200 rounded-md p-1 bg-white">
-                            {[3, 6, 8].map(days => (
-                                <button
-                                    key={days}
-                                    onClick={() => setPredictionHorizon(days)}
-                                    className={`flex-1 sm:flex-none px-3 py-1.5 text-xs rounded transition cursor-pointer ${
-                                        predictionHorizon === days
-                                            ? 'bg-green-600 text-white font-medium shadow-2xs'
-                                            : 'text-slate-600 hover:text-slate-900'
-                                    }`}
-                                >
-                                    {days} Hari
-                                </button>
-                            ))}
-                        </div>
-
-                        <button
-                            onClick={handleRunPrediction}
-                            disabled={aiLoading}
-                            className="bg-green-600 hover:bg-green-700 text-white text-xs sm:text-sm rounded-md px-4 py-2 font-medium transition flex items-center justify-center gap-1.5 disabled:opacity-50 cursor-pointer shadow-2xs"
-                        >
-                            {aiLoading ? (
-                                <>
-                                    <RefreshCw size={14} className="animate-spin" />
-                                    <span>Memproses...</span>
-                                </>
-                            ) : (
-                                <span>Jalankan Prediksi</span>
-                            )}
-                        </button>
-                    </div>
-                </div>
-
-                {/* AI Output Summary */}
-                {aiResult ? (
-                    <div className="mt-4 space-y-4">
-                        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4">
-                            <div className="p-3.5 border border-slate-200 rounded-lg bg-white">
-                                <p className="text-xs text-slate-500">Tren</p>
-                                <p className={`text-base font-semibold mt-1 capitalize ${
-                                    aiResult.trend === 'naik' ? 'text-green-600' : aiResult.trend === 'turun' ? 'text-rose-500' : 'text-slate-700'
-                                }`}>
-                                    {aiResult.trend}
-                                </p>
-                            </div>
-
-                            <div className="p-3.5 border border-slate-200 rounded-lg bg-white">
-                                <p className="text-xs text-slate-500">Confidence</p>
-                                <p className="text-base font-semibold text-slate-800 mt-1">
-                                    {aiResult.confidence}%
-                                </p>
-                            </div>
-
-                            <div className="p-3.5 border border-slate-200 rounded-lg bg-white">
-                                <p className="text-xs text-slate-500">Rekomendasi</p>
-                                <p className="text-base font-semibold text-slate-800 mt-1">
-                                    {aiResult.recommendation}
-                                </p>
-                            </div>
-                        </div>
-
-                        {/* Rincian Prediksi */}
-                        {aiResult.predictions && (
-                            <div className="pt-2">
-                                <p className="text-xs font-semibold text-slate-600 mb-2">
-                                    Rincian Perkiraan Harian ({aiResult.commodity})
-                                </p>
-                                <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-8 gap-2">
-                                    {aiResult.predictions.map((p, i) => (
-                                        <div key={i} className="p-2 sm:p-2.5 border border-slate-200 rounded-md bg-white text-center">
-                                            <p className="text-[10px] text-slate-500 font-medium truncate">
-                                                {formatDateShort(p.date)}
-                                            </p>
-                                            <p className="text-xs font-semibold text-slate-800 mt-0.5 truncate">
-                                                {currency} {formatRupiah(p.price)}
-                                            </p>
-                                        </div>
-                                    ))}
-                                </div>
-                            </div>
-                        )}
-                    </div>
-                ) : (
-                    <div className="mt-4 p-4 border border-dashed border-slate-200 rounded-lg text-center text-xs text-slate-500">
-                        Pilih periode (3, 6, 8 Hari) dan klik <strong className="text-slate-700">"Jalankan Prediksi"</strong> untuk melihat perkiraan harga.
-                    </div>
-                )}
             </div>
 
             {/* Commodity Info Card */}
