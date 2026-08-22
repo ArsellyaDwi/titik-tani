@@ -2,128 +2,66 @@ import { NextResponse } from 'next/server'
 import { supabase } from '@/lib/supabase'
 import { analyzeCommodityData } from '@/lib/analysis'
 
-import { execFile } from 'child_process'
-import { promisify } from 'util'
-import path from 'path'
-
-
-// ============================================================
-// NEXT.JS CONFIG
-// ============================================================
-
-// WAJIB Node.js runtime karena kita memakai child_process
-export const runtime = 'nodejs'
-
 export const dynamic = 'force-dynamic'
-
-
-// ============================================================
-// CONFIG
-// ============================================================
-
-const execFileAsync = promisify(execFile)
 
 const ALLOWED_HORIZONS = [3, 6, 8]
 
-// Kalau command Python kamu berbeda,
-// bisa set di .env:
-// PYTHON_BIN=python
-//
-// Windows umumnya cukup "python"
-const PYTHON_BIN =
-    process.env.PYTHON_BIN || 'python'
+// Kalau nanti URL berubah, cukup ubah Environment Variable.
+// Untuk lokal juga tetap bisa memakai fallback ini.
+const ML_API_URL =
+    process.env.ML_API_URL ||
+    'https://acell.pythonanywhere.com'
 
 
 // ============================================================
-// JALANKAN MODEL PYTHON
+// PANGGIL ML API PYTHONANYWHERE
 // ============================================================
 
-async function runPythonPrediction({
+async function runMLPrediction({
     commodityId,
     history,
     horizon
 }) {
-    // Lokasi:
-    // project/ml/predict.py
-    const pythonScript = path.join(
-        process.cwd(),
-        'ml',
-        'predict.py'
-    )
-
-    const payload = {
-        commodityId,
-        horizon: Number(horizon),
-        history
-    }
-
-    const inputJson = JSON.stringify(payload)
-
     try {
-        const {
-            stdout,
-            stderr
-        } = await execFileAsync(
-            PYTHON_BIN,
-            [
-                pythonScript,
-                inputJson
-            ],
+        const response = await fetch(
+            `${ML_API_URL}/predict`,
             {
-                cwd: process.cwd(),
+                method: 'POST',
 
-                // supaya output Python cukup besar tetap aman
-                maxBuffer:
-                    1024 * 1024 * 10,
+                headers: {
+                    'Content-Type': 'application/json'
+                },
 
-                windowsHide: true
+                body: JSON.stringify({
+                    commodityId,
+                    horizon: Number(horizon),
+                    history
+                }),
+
+                cache: 'no-store'
             }
         )
-
-        if (stderr && stderr.trim()) {
-            console.warn(
-                'PYTHON STDERR:',
-                stderr
-            )
-        }
-
-        if (!stdout || !stdout.trim()) {
-            throw new Error(
-                'Model Python tidak mengembalikan output.'
-            )
-        }
-
-        // predict.py kita mengeluarkan JSON
-        const lines = stdout
-            .trim()
-            .split(/\r?\n/)
-            .filter(Boolean)
-
-        // Ambil baris terakhir untuk berjaga-jaga
-        // kalau Python mengeluarkan log tambahan
-        const lastLine =
-            lines[lines.length - 1]
 
         let result
 
         try {
-            result = JSON.parse(
-                lastLine
-            )
+            result = await response.json()
         } catch {
-            console.error(
-                'OUTPUT PYTHON:',
-                stdout
-            )
-
             throw new Error(
-                'Output model Python bukan JSON yang valid.'
+                'ML API tidak mengembalikan JSON yang valid.'
             )
         }
 
-        if (!result.success) {
+        if (!response.ok) {
             throw new Error(
-                result.error ||
+                result?.error ||
+                `ML API gagal dengan status ${response.status}.`
+            )
+        }
+
+        if (!result?.success) {
+            throw new Error(
+                result?.error ||
                 'Model machine learning gagal melakukan prediksi.'
             )
         }
@@ -132,13 +70,13 @@ async function runPythonPrediction({
 
     } catch (error) {
         console.error(
-            'PYTHON PREDICTION ERROR:',
+            'ML API ERROR:',
             error
         )
 
         throw new Error(
             error?.message ||
-            'Gagal menjalankan model machine learning.'
+            'Gagal terhubung ke layanan machine learning.'
         )
     }
 }
@@ -168,7 +106,7 @@ export async function POST(req) {
 
 
         // ====================================================
-        // VALIDASI
+        // VALIDASI INPUT
         // ====================================================
 
         if (!commodityId) {
@@ -233,15 +171,13 @@ export async function POST(req) {
             }))
             .filter(item =>
                 item.date &&
-                Number.isFinite(
-                    item.price
-                ) &&
+                Number.isFinite(item.price) &&
                 item.price > 0
             )
             .sort(
                 (a, b) =>
-                    new Date(a.date) -
-                    new Date(b.date)
+                    new Date(a.date).getTime() -
+                    new Date(b.date).getTime()
             )
 
 
@@ -263,11 +199,8 @@ export async function POST(req) {
         // ====================================================
         // ANALISIS TAMBAHAN
         //
-        // Ini BUKAN yang menghitung predictedPrice.
-        //
-        // Harga prediksi akan berasal dari Random Forest.
-        // analyzeCommodityData hanya dipakai untuk
-        // rekomendasi/penjelasan.
+        // Bukan untuk predictedPrice.
+        // predictedPrice berasal dari Random Forest Python.
         // ====================================================
 
         let analysisResult = null
@@ -277,19 +210,21 @@ export async function POST(req) {
                 analyzeCommodityData(
                     {
                         id: commodityId,
+
                         name:
                             commodityName ||
                             'Komoditas',
+
                         slug:
                             String(
                                 commodityId
                             )
                     },
+
                     sortedHistory
                 )
-        } catch (
-        analysisError
-        ) {
+
+        } catch (analysisError) {
             console.warn(
                 'ANALYSIS ERROR:',
                 analysisError
@@ -298,21 +233,23 @@ export async function POST(req) {
 
 
         // ====================================================
-        // RANDOM FOREST PREDICTION
+        // RANDOM FOREST VIA PYTHONANYWHERE
         // ====================================================
 
         const mlResult =
-            await runPythonPrediction({
+            await runMLPrediction({
                 commodityId,
+
                 history:
                     sortedHistory,
+
                 horizon:
                     selectedHorizon
             })
 
 
         // ====================================================
-        // VALIDASI OUTPUT MODEL
+        // VALIDASI OUTPUT ML
         // ====================================================
 
         const predictedPrice =
@@ -325,15 +262,75 @@ export async function POST(req) {
                 mlResult.currentPrice
             )
 
+        const minPrice =
+            Number(
+                mlResult.minPrice
+            )
+
+        const maxPrice =
+            Number(
+                mlResult.maxPrice
+            )
+
+        const confidence =
+            Number(
+                mlResult.confidence
+            )
+
+        const changePercent =
+            Number(
+                mlResult.changePercent
+            )
+
+
         if (
-            !Number.isFinite(
-                predictedPrice
-            ) ||
+            !Number.isFinite(predictedPrice) ||
             predictedPrice <= 0
         ) {
             throw new Error(
                 'Model menghasilkan predictedPrice yang tidak valid.'
             )
+        }
+
+        if (
+            !Number.isFinite(currentPrice) ||
+            currentPrice <= 0
+        ) {
+            throw new Error(
+                'Model menghasilkan currentPrice yang tidak valid.'
+            )
+        }
+
+
+        // ====================================================
+        // REKOMENDASI BERDASARKAN HASIL ML
+        // ====================================================
+
+        let recommendation =
+            'Pantau'
+
+        let harvestAdvice =
+            'Model memperkirakan harga relatif stabil hingga waktu panen.'
+
+
+        if (
+            mlResult.direction === 'Naik'
+        ) {
+            recommendation =
+                'Pertimbangkan Tunda Panen'
+
+            harvestAdvice =
+                'Model memperkirakan harga meningkat. Jika kondisi tanaman memungkinkan, pertimbangkan menunggu hingga waktu panen yang dipilih.'
+        }
+
+        else if (
+            mlResult.direction === 'Turun'
+        ) {
+            recommendation =
+                'Pertimbangkan Panen Lebih Awal'
+
+            harvestAdvice =
+                'Model memperkirakan harga menurun. Pertimbangkan panen lebih awal jika kondisi tanaman dan kondisi lapangan memungkinkan.'
         }
 
 
@@ -345,29 +342,31 @@ export async function POST(req) {
             try {
 
                 const predictionRow = {
-                    commodity_id: commodityId,
 
-                    predicted_date: mlResult.predictedDate,
+                    commodity_id:
+                        commodityId,
 
-                    predicted_price: predictedPrice,
+                    predicted_date:
+                        mlResult.predictedDate,
 
-                    confidence: Number(
-                        mlResult.confidence
-                    ),
+                    predicted_price:
+                        predictedPrice,
+
+                    confidence,
 
                     model_name:
                         mlResult.model_name,
 
                     horizon:
-                        Number(mlResult.horizon),
+                        Number(
+                            mlResult.horizon
+                        ),
 
                     direction:
                         mlResult.direction,
 
                     change_percent:
-                        Number(
-                            mlResult.changePercent
-                        )
+                        changePercent
                 }
 
 
@@ -393,44 +392,13 @@ export async function POST(req) {
                     )
                 }
 
-            } catch (
-            databaseError
-            ) {
+            } catch (databaseError) {
+
                 console.warn(
                     'DATABASE ERROR:',
                     databaseError
                 )
             }
-        }
-
-
-        // ====================================================
-        // REKOMENDASI
-        // ====================================================
-
-        let recommendation = 'Pantau'
-        let harvestAdvice =
-            'Harga diperkirakan relatif stabil hingga waktu panen.'
-
-        if (mlResult.direction === 'Naik') {
-            recommendation = 'Pertimbangkan Tunda Panen'
-
-            harvestAdvice =
-                'Model memperkirakan harga meningkat. Jika kondisi tanaman memungkinkan, pertimbangkan menunggu hingga waktu panen yang dipilih.'
-        }
-
-        else if (mlResult.direction === 'Turun') {
-            recommendation = 'Pertimbangkan Panen Lebih Awal'
-
-            harvestAdvice =
-                'Model memperkirakan harga menurun. Pertimbangkan panen lebih awal jika kondisi tanaman dan kondisi lapangan memungkinkan.'
-        }
-
-        else {
-            recommendation = 'Pantau'
-
-            harvestAdvice =
-                'Model memperkirakan harga relatif stabil hingga waktu panen.'
         }
 
 
@@ -466,20 +434,11 @@ export async function POST(req) {
             predicted_date:
                 mlResult.predictedDate,
 
-            minPrice:
-                Number(
-                    mlResult.minPrice
-                ),
+            minPrice,
 
-            maxPrice:
-                Number(
-                    mlResult.maxPrice
-                ),
+            maxPrice,
 
-            changePercent:
-                Number(
-                    mlResult.changePercent
-                ),
+            changePercent,
 
             direction:
                 mlResult.direction,
@@ -487,10 +446,7 @@ export async function POST(req) {
             trend:
                 mlResult.direction,
 
-            confidence:
-                Number(
-                    mlResult.confidence
-                ),
+            confidence,
 
             recommendation,
 
@@ -507,8 +463,6 @@ export async function POST(req) {
             model_name:
                 mlResult.model_name,
 
-            // berguna untuk memastikan frontend
-            // benar-benar memakai ML
             prediction_source:
                 'machine_learning',
 
@@ -517,19 +471,11 @@ export async function POST(req) {
         }
 
 
-        // ====================================================
-        // SUCCESS
-        // ====================================================
-
         return NextResponse.json(
             responsePayload
         )
 
     } catch (error) {
-
-        // ====================================================
-        // ERROR
-        // ====================================================
 
         console.error(
             'ERROR /api/predict:',
