@@ -1,75 +1,72 @@
-from fastapi import FastAPI, HTTPException
-from pydantic import BaseModel
-from typing import List, Optional
-
+from flask import Flask, request, jsonify
 from predict import predict_price
 
-
-app = FastAPI(
-    title="TitikTani ML API",
-    version="1.0.0"
-)
-
-
-class HistoryItem(BaseModel):
-    date: Optional[str] = None
-    recorded_date: Optional[str] = None
-    price: float
-
-
-class PredictionRequest(BaseModel):
-    commodityId: str
-    horizon: int
-    history: List[HistoryItem]
+app = Flask(__name__)
 
 
 @app.get("/")
 def root():
-    return {
+    return jsonify({
         "success": True,
         "service": "TitikTani ML API",
         "algorithm": "RandomForestRegressor"
-    }
+    })
 
 
 @app.get("/health")
 def health():
-    return {
+    return jsonify({
         "success": True,
         "status": "healthy"
-    }
+    })
 
 
 @app.post("/predict")
-def predict(request: PredictionRequest):
-
-    if request.horizon not in [3, 6, 8]:
-        raise HTTPException(
-            status_code=400,
-            detail="Horizon hanya boleh 3, 6, atau 8 hari."
-        )
-
+def predict():
     try:
+        data = request.get_json()
 
-        history = [
-            item.model_dump()
-            for item in request.history
-        ]
+        if not data:
+            return jsonify({
+                "success": False,
+                "error": "Body JSON wajib dikirim."
+            }), 400
+
+        commodity_id = data.get("commodityId")
+        horizon = int(data.get("horizon", 3))
+        history = data.get("history", [])
+
+        if not commodity_id:
+            return jsonify({
+                "success": False,
+                "error": "commodityId wajib diisi."
+            }), 400
+
+        if horizon not in [3, 6, 8]:
+            return jsonify({
+                "success": False,
+                "error": "Horizon hanya boleh 3, 6, atau 8 hari."
+            }), 400
+
+        if not isinstance(history, list) or len(history) == 0:
+            return jsonify({
+                "success": False,
+                "error": "history wajib berupa array dan tidak boleh kosong."
+            }), 400
 
         result = predict_price(
-            commodity_id=request.commodityId,
+            commodity_id=commodity_id,
             history=history,
-            horizon=request.horizon
+            horizon=horizon
         )
 
-        return {
+        return jsonify({
             "success": True,
             **result
-        }
+        })
 
     except Exception as error:
-
-        raise HTTPException(
-            status_code=500,
-            detail=str(error)
-        )
+        return jsonify({
+            "success": False,
+            "error": str(error)
+        }), 500
