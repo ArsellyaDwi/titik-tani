@@ -1,238 +1,526 @@
 /**
- * TitikTani AI Engine / Forecasting Module (MVP)
+ * TitikTani AI Engine / Forecasting Module
  * Model: TitikTani Forecast v1.0
- * 
- * Menghitung estimasi harga saat panen untuk horizon 3, 6, dan 8 hari
- * berdasarkan pola pergerakan data historis murni tanpa Math.random().
- * 
- * Menjawab pertanyaan petani:
- * "Jika saya panen 3 hari, 6 hari, atau 8 hari lagi, apakah harga komoditas diperkirakan
- * naik, turun, atau stabil dibanding harga sekarang, dan kira-kira harga jualnya berada di kisaran berapa?"
+ *
+ * Menghitung estimasi harga saat panen untuk horizon:
+ * 3, 6, dan 8 hari.
+ *
+ * Tidak menggunakan Math.random().
  */
 
-export const MODEL_NAME = 'TitikTani Forecast v1.0';
+export const MODEL_NAME = 'TitikTani Forecast v1.0'
 
-export const DISCLAIMER_TEXT = "Prediksi merupakan estimasi berdasarkan pola harga historis. Harga aktual saat panen dapat berbeda karena kondisi pasar, pasokan, permintaan, cuaca, dan faktor lainnya.";
+export const DISCLAIMER_TEXT =
+    'Prediksi merupakan estimasi berdasarkan pola harga historis. Harga aktual saat panen dapat berbeda karena kondisi pasar, pasokan, permintaan, cuaca, dan faktor lainnya.'
 
-// Threshold perubahan harga untuk klasifikasi arah
 export const DIRECTION_THRESHOLDS = {
-    UP_MIN_PERCENT: 1.0,      // > +1.0% -> Naik
-    DOWN_MAX_PERCENT: -1.0    // < -1.0% -> Turun
-};
-
-/**
- * Format angka ke Rupiah
- */
-export function formatRupiah(val) {
-    if (typeof val !== 'number' || isNaN(val)) {
-        if (typeof val === 'string') return val;
-        return '0';
-    }
-    return val.toLocaleString('id-ID');
+    UP_MIN_PERCENT: 1.0,
+    DOWN_MAX_PERCENT: -1.0
 }
 
-/**
- * Format tanggal ISO (YYYY-MM-DD) ke Bahasa Indonesia (DD MMMM YYYY)
- */
+/* =========================================================
+   FORMAT RUPIAH
+========================================================= */
+
+export function formatRupiah(val) {
+    if (typeof val !== 'number' || Number.isNaN(val)) {
+        if (typeof val === 'string') return val
+        return '0'
+    }
+
+    return val.toLocaleString('id-ID')
+}
+
+/* =========================================================
+   FORMAT TANGGAL INDONESIA
+========================================================= */
+
 export function formatDateIndo(dateStr) {
-    if (!dateStr) return '';
-    const parts = dateStr.split('-');
+    if (!dateStr) return ''
+
+    const parts = String(dateStr).split('-')
+
     if (parts.length === 3) {
         const months = [
-            'Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni',
-            'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember'
-        ];
-        const mIdx = parseInt(parts[1], 10) - 1;
-        return `${parseInt(parts[2], 10)} ${months[mIdx] || parts[1]} ${parts[0]}`;
+            'Januari',
+            'Februari',
+            'Maret',
+            'April',
+            'Mei',
+            'Juni',
+            'Juli',
+            'Agustus',
+            'September',
+            'Oktober',
+            'November',
+            'Desember'
+        ]
+
+        const monthIndex = parseInt(parts[1], 10) - 1
+
+        return `${parseInt(parts[2], 10)} ${
+            months[monthIndex] || parts[1]
+        } ${parts[0]}`
     }
-    return dateStr;
+
+    return dateStr
 }
 
-/**
- * Menghitung estimasi prediksi panen untuk satu horizon tertentu atau seluruh horizon.
- * 
- * @param {Array<{date?: string, recorded_date?: string, price: number}>} historicalPrices - Riwayat harga terurut ASC
- * @param {number} horizon - Jumlah hari panen ke depan (3, 6, 8)
- * @param {string} commodityId - ID komoditas (opsional)
- * @returns {Object} Objek prediksi panen komprehensif
- */
-export function generatePrediction(historicalPrices = [], horizon = 3, commodityId = '') {
-    if (!Array.isArray(historicalPrices) || historicalPrices.length === 0) {
-        return null;
+/* =========================================================
+   GENERATE PREDICTION
+========================================================= */
+
+export function generatePrediction(
+    historicalPrices = [],
+    horizon = 3,
+    commodityId = ''
+) {
+    if (
+        !Array.isArray(historicalPrices) ||
+        historicalPrices.length === 0
+    ) {
+        return null
     }
 
-    const sorted = [...historicalPrices].sort(
-        (a, b) => new Date(a.date || a.recorded_date) - new Date(b.date || b.recorded_date)
-    );
-    const prices = sorted.map(p => Number(p.price));
-    const n = prices.length;
+    const sorted = [...historicalPrices]
+        .map(item => ({
+            date: item.date || item.recorded_date,
+            price: Number(item.price)
+        }))
+        .filter(item => {
+            return (
+                item.date &&
+                Number.isFinite(item.price) &&
+                item.price > 0
+            )
+        })
+        .sort((a, b) => {
+            return (
+                new Date(a.date).getTime() -
+                new Date(b.date).getTime()
+            )
+        })
 
-    const latestRecord = sorted[n - 1];
-    const latestPrice = Number(latestRecord.price);
-    const latestDateStr = latestRecord.date || latestRecord.recorded_date || '2026-08-20';
-    const latestDate = new Date(latestDateStr + 'T00:00:00Z');
+    if (sorted.length === 0) {
+        return null
+    }
 
-    // Tanggal target panen
-    const targetDate = new Date(latestDate);
-    targetDate.setUTCDate(targetDate.getUTCDate() + horizon);
-    const predictedDateStr = targetDate.toISOString().split('T')[0];
-    const formattedPredictedDate = formatDateIndo(predictedDateStr);
+    const prices = sorted.map(item => item.price)
+    const n = prices.length
+
+    const latestRecord = sorted[n - 1]
+    const latestPrice = Number(latestRecord.price)
+    const latestDateStr = latestRecord.date
+
+    /*
+     * PENTING:
+     * Tanggal prediksi dihitung dari tanggal data TERBARU,
+     * bukan dari tanggal request/API.
+     */
+    const latestDate = new Date(
+        `${latestDateStr}T00:00:00Z`
+    )
+
+    const targetDate = new Date(latestDate)
+
+    targetDate.setUTCDate(
+        targetDate.getUTCDate() + Number(horizon)
+    )
+
+    const predictedDateStr =
+        targetDate.toISOString().split('T')[0]
+
+    const formattedPredictedDate =
+        formatDateIndo(predictedDateStr)
+
+    /* =====================================================
+       JIKA HANYA ADA 1 DATA
+    ===================================================== */
 
     if (n < 2) {
         return {
             commodity_id: commodityId,
-            horizon,
+
+            horizon: Number(horizon),
+
             predictedDate: predictedDateStr,
             predicted_date: predictedDateStr,
             formattedDate: formattedPredictedDate,
+
             currentPrice: latestPrice,
+
             predictedPrice: latestPrice,
             predicted_price: latestPrice,
-            minPrice: Math.round(latestPrice * 0.96),
-            maxPrice: Math.round(latestPrice * 1.04),
+
+            minPrice: Math.round(
+                latestPrice * 0.96
+            ),
+
+            maxPrice: Math.round(
+                latestPrice * 1.04
+            ),
+
             changePercent: 0,
+
             direction: 'Stabil',
-            confidence: 75,
+
+            confidence: 60,
+
             model_name: MODEL_NAME,
-            insight: `Harga diperkirakan relatif stabil di sekitar Rp${formatRupiah(latestPrice)}/kg saat memasuki waktu panen ${horizon} hari lagi (${formattedPredictedDate}).`,
+
+            insight:
+                `Harga diperkirakan relatif stabil ` +
+                `di sekitar Rp${formatRupiah(latestPrice)}/kg ` +
+                `saat memasuki waktu panen ${horizon} hari lagi ` +
+                `(${formattedPredictedDate}).`,
+
             disclaimer: DISCLAIMER_TEXT
-        };
+        }
     }
 
-    // 1. Hitung Perubahan Harian (Daily Changes)
-    const dailyChanges = [];
+    /* =====================================================
+       1. PERUBAHAN HARGA HARIAN
+    ===================================================== */
+
+    const dailyChanges = []
+
     for (let i = 1; i < n; i++) {
-        dailyChanges.push(prices[i] - prices[i - 1]);
+        dailyChanges.push(
+            prices[i] - prices[i - 1]
+        )
     }
 
-    // 2. Outlier Handling: Cap pergerakan harian agar tidak menduplikasi lonjakan ekstrem
-    // Misal lonjakan beras medium 19->20 Agustus tidak diekstrapolasi terus-menerus
-    const cappedChanges = dailyChanges.map((change, idx) => {
-        const base = prices[idx];
-        const maxThreshold = base * 0.045; // Cap 4.5% fluktuasi per hari
-        if (change > maxThreshold) return maxThreshold;
-        if (change < -maxThreshold) return -maxThreshold;
-        return change;
-    });
+    /* =====================================================
+       2. CAP OUTLIER
+    ===================================================== */
 
-    // 3. Weighted Moving Average (Data hari terbaru memiliki bobot lebih tinggi)
-    let totalWeight = 0;
-    let weightedChangeSum = 0;
-    cappedChanges.forEach((change, index) => {
-        const weight = index + 1; // Bobot bertahap: 1, 2, 3, ...
-        weightedChangeSum += change * weight;
-        totalWeight += weight;
-    });
+    const cappedChanges = dailyChanges.map(
+        (change, index) => {
+            const basePrice = prices[index]
 
-    const weightedAvgDailyChange = totalWeight > 0 ? (weightedChangeSum / totalWeight) : 0;
+            const maxThreshold =
+                basePrice * 0.045
 
-    // 4. Volatilitas Historis & Koefisien Variasi
-    const meanPrice = prices.reduce((a, b) => a + b, 0) / n;
-    const variance = prices.reduce((sum, val) => sum + Math.pow(val - meanPrice, 2), 0) / n;
-    const stdDev = Math.sqrt(variance);
-    const cv = meanPrice > 0 ? (stdDev / meanPrice) : 0.04; // Coeff of Variation
+            if (change > maxThreshold) {
+                return maxThreshold
+            }
 
-    // 5. Perhitungan Berdasarkan Horizon Waktu
-    let dampingFactor = 0.95;
-    let confidenceDrop = 0;
-    let rangeMultiplier = 1.0;
+            if (change < -maxThreshold) {
+                return -maxThreshold
+            }
+
+            return change
+        }
+    )
+
+    /* =====================================================
+       3. WEIGHTED MOVING AVERAGE
+    ===================================================== */
+
+    let totalWeight = 0
+    let weightedChangeSum = 0
+
+    cappedChanges.forEach(
+        (change, index) => {
+            const weight = index + 1
+
+            weightedChangeSum +=
+                change * weight
+
+            totalWeight += weight
+        }
+    )
+
+    const weightedAvgDailyChange =
+        totalWeight > 0
+            ? weightedChangeSum / totalWeight
+            : 0
+
+    /* =====================================================
+       4. VOLATILITAS
+    ===================================================== */
+
+    const meanPrice =
+        prices.reduce(
+            (sum, value) => sum + value,
+            0
+        ) / n
+
+    const variance =
+        prices.reduce(
+            (sum, value) =>
+                sum +
+                Math.pow(
+                    value - meanPrice,
+                    2
+                ),
+            0
+        ) / n
+
+    const stdDev = Math.sqrt(variance)
+
+    const cv =
+        meanPrice > 0
+            ? stdDev / meanPrice
+            : 0.04
+
+    /* =====================================================
+       5. PARAMETER HORIZON
+       
+       SEKARANG:
+       3 / 6 / 8
+    ===================================================== */
+
+    let dampingFactor
+    let confidenceDrop
+    let rangeMultiplier
 
     if (horizon === 3) {
-        dampingFactor = 0.95;
-        confidenceDrop = 0;
-        rangeMultiplier = 1.0;
+        dampingFactor = 0.95
+        confidenceDrop = 0
+        rangeMultiplier = 1.0
     } else if (horizon === 6) {
-        dampingFactor = 0.85;
-        confidenceDrop = 6;
-        rangeMultiplier = 1.4;
+        dampingFactor = 0.87
+        confidenceDrop = 5
+        rangeMultiplier = 1.35
     } else if (horizon === 8) {
-        dampingFactor = 0.75;
-        confidenceDrop = 11;
-        rangeMultiplier = 1.7;
+        dampingFactor = 0.80
+        confidenceDrop = 8
+        rangeMultiplier = 1.55
     } else {
-        dampingFactor = Math.max(0.6, 1 - (horizon * 0.03));
-        confidenceDrop = Math.min(25, horizon * 1.5);
-        rangeMultiplier = Math.sqrt(horizon / 3);
+        /*
+         * Fallback untuk horizon lain.
+         * Tetapi frontend kita hanya memakai 3, 6, 8.
+         */
+        dampingFactor = Math.max(
+            0.6,
+            1 - horizon * 0.03
+        )
+
+        confidenceDrop = Math.min(
+            25,
+            horizon * 1.5
+        )
+
+        rangeMultiplier =
+            Math.sqrt(horizon / 3)
     }
 
-    // Proyeksi delta harga
-    const projectedDelta = weightedAvgDailyChange * horizon * dampingFactor;
-    let predictedPrice = Math.round(latestPrice + projectedDelta);
+    /* =====================================================
+       6. PROYEKSI HARGA
+    ===================================================== */
 
-    if (predictedPrice <= 0) {
-        predictedPrice = Math.round(latestPrice * 0.9);
+    const projectedDelta =
+        weightedAvgDailyChange *
+        Number(horizon) *
+        dampingFactor
+
+    let predictedPrice =
+        Math.round(
+            latestPrice + projectedDelta
+        )
+
+    if (
+        !Number.isFinite(predictedPrice) ||
+        predictedPrice <= 0
+    ) {
+        predictedPrice =
+            Math.round(
+                latestPrice * 0.9
+            )
     }
 
-    // Perubahan persentase dari harga sekarang
-    const rawChange = ((predictedPrice - latestPrice) / latestPrice) * 100;
-    const changePercent = Number(rawChange.toFixed(1));
+    /* =====================================================
+       7. PERSENTASE PERUBAHAN
+    ===================================================== */
 
-    // Arah Harga (Naik, Turun, Stabil)
-    let direction = 'Stabil';
-    if (changePercent > DIRECTION_THRESHOLDS.UP_MIN_PERCENT) {
-        direction = 'Naik';
-    } else if (changePercent < DIRECTION_THRESHOLDS.DOWN_MAX_PERCENT) {
-        direction = 'Turun';
-    } else {
-        direction = 'Stabil';
+    const rawChange =
+        latestPrice > 0
+            ? (
+                (predictedPrice - latestPrice) /
+                latestPrice
+            ) * 100
+            : 0
+
+    const changePercent =
+        Number(rawChange.toFixed(1))
+
+    /* =====================================================
+       8. ARAH HARGA
+    ===================================================== */
+
+    let direction = 'Stabil'
+
+    if (
+        changePercent >
+        DIRECTION_THRESHOLDS.UP_MIN_PERCENT
+    ) {
+        direction = 'Naik'
+    } else if (
+        changePercent <
+        DIRECTION_THRESHOLDS.DOWN_MAX_PERCENT
+    ) {
+        direction = 'Turun'
     }
 
-    // 6. Kisaran Harga (Min & Max) berdasarkan volatilitas dan horizon panen
-    // Semakin volatile & semakin jauh horizon, kisaran semakin lebar
-    const baseMarginPercent = Math.max(0.025, Math.min(0.08, cv * 0.85));
-    const rangeMargin = Math.round(predictedPrice * baseMarginPercent * rangeMultiplier);
+    /* =====================================================
+       9. RANGE HARGA
+    ===================================================== */
 
-    const minPrice = Math.max(Math.round(latestPrice * 0.5), predictedPrice - rangeMargin);
-    const maxPrice = predictedPrice + rangeMargin;
+    const baseMarginPercent =
+        Math.max(
+            0.025,
+            Math.min(
+                0.08,
+                cv * 0.85
+            )
+        )
 
-    // 7. Confidence Score (Rentang 60% - 90%)
-    // Volatilitas tinggi -> confidence lebih rendah, horizon jauh -> confidence lebih rendah
-    const baseConfidence = Math.max(68, Math.min(89, Math.round(90 - (cv * 140))));
-    const confidence = Math.max(60, Math.min(90, Math.round(baseConfidence - confidenceDrop)));
+    const rangeMargin =
+        Math.round(
+            predictedPrice *
+            baseMarginPercent *
+            rangeMultiplier
+        )
 
-    // 8. Insight Singkat Kontekstual untuk Petani
-    let insight = '';
-    const formattedCurrent = formatRupiah(latestPrice);
-    const formattedPred = formatRupiah(predictedPrice);
-    const formattedMin = formatRupiah(minPrice);
-    const formattedMax = formatRupiah(maxPrice);
+    const minPrice =
+        Math.max(
+            Math.round(latestPrice * 0.5),
+            predictedPrice - rangeMargin
+        )
+
+    const maxPrice =
+        predictedPrice + rangeMargin
+
+    /* =====================================================
+       10. CONFIDENCE
+    ===================================================== */
+
+    const baseConfidence =
+        Math.max(
+            68,
+            Math.min(
+                89,
+                Math.round(
+                    90 - cv * 140
+                )
+            )
+        )
+
+    const confidence =
+        Math.max(
+            60,
+            Math.min(
+                90,
+                Math.round(
+                    baseConfidence -
+                    confidenceDrop
+                )
+            )
+        )
+
+    /* =====================================================
+       11. INSIGHT
+    ===================================================== */
+
+    const formattedCurrent =
+        formatRupiah(latestPrice)
+
+    const formattedPred =
+        formatRupiah(predictedPrice)
+
+    const formattedMin =
+        formatRupiah(minPrice)
+
+    const formattedMax =
+        formatRupiah(maxPrice)
+
+    let insight = ''
 
     if (direction === 'Naik') {
-        insight = `Harga diperkirakan berada di atas harga saat ini (Rp${formattedCurrent}/kg) pada waktu panen ${horizon} hari lagi (${formattedPredictedDate}). Perkiraan harga bergerak dalam kisaran Rp${formattedMin} – Rp${formattedMax}/kg.`;
+        insight =
+            `Harga diperkirakan berada di atas harga saat ini ` +
+            `(Rp${formattedCurrent}/kg) pada waktu panen ` +
+            `${horizon} hari lagi (${formattedPredictedDate}). ` +
+            `Estimasi harga sekitar Rp${formattedPred}/kg ` +
+            `dengan kisaran Rp${formattedMin} – Rp${formattedMax}/kg.`
     } else if (direction === 'Turun') {
-        insight = `Harga diperkirakan berada di bawah harga saat ini (Rp${formattedCurrent}/kg) pada waktu panen ${horizon} hari lagi (${formattedPredictedDate}). Perkiraan harga bergerak dalam kisaran Rp${formattedMin} – Rp${formattedMax}/kg.`;
+        insight =
+            `Harga diperkirakan berada di bawah harga saat ini ` +
+            `(Rp${formattedCurrent}/kg) pada waktu panen ` +
+            `${horizon} hari lagi (${formattedPredictedDate}). ` +
+            `Estimasi harga sekitar Rp${formattedPred}/kg ` +
+            `dengan kisaran Rp${formattedMin} – Rp${formattedMax}/kg.`
     } else {
-        insight = `Harga diperkirakan tidak mengalami perubahan besar dari harga saat ini (Rp${formattedCurrent}/kg) hingga waktu panen ${horizon} hari lagi (${formattedPredictedDate}). Perkiraan harga bergerak dalam kisaran Rp${formattedMin} – Rp${formattedMax}/kg.`;
+        insight =
+            `Harga diperkirakan tidak mengalami perubahan besar ` +
+            `dari harga saat ini (Rp${formattedCurrent}/kg) ` +
+            `hingga waktu panen ${horizon} hari lagi ` +
+            `(${formattedPredictedDate}). ` +
+            `Estimasi harga sekitar Rp${formattedPred}/kg ` +
+            `dengan kisaran Rp${formattedMin} – Rp${formattedMax}/kg.`
     }
+
+    /* =====================================================
+       RETURN
+    ===================================================== */
 
     return {
         commodity_id: commodityId,
-        horizon,
+
+        horizon: Number(horizon),
+
         predictedDate: predictedDateStr,
         predicted_date: predictedDateStr,
         formattedDate: formattedPredictedDate,
+
         currentPrice: latestPrice,
+
         predictedPrice,
         predicted_price: predictedPrice,
+
         minPrice,
         maxPrice,
+
         changePercent,
+
         direction,
+
         confidence,
+
         model_name: MODEL_NAME,
+
         insight,
+
         disclaimer: DISCLAIMER_TEXT
-    };
+    }
 }
 
-/**
- * Menghasilkan kumpulan prediksi panen untuk 3 horizon (3, 6, 8 hari).
- * 
- * @param {Array<{date?: string, recorded_date?: string, price: number}>} historicalPrices - Rekaman harga historis
- * @param {string} commodityId - ID komoditas
- * @returns {Array<Object>} Array 3 objek prediksi panen
- */
-export function calculatePredictions(historicalPrices = [], commodityId = '') {
-    const horizons = [3, 6, 8];
-    return horizons.map(h => generatePrediction(historicalPrices, h, commodityId)).filter(Boolean);
+/* =========================================================
+   CALCULATE ALL PREDICTIONS
+
+   INI BAGIAN PALING PENTING.
+
+   Frontend:
+   [3, 6, 8]
+
+   Backend:
+   [3, 6, 8]
+========================================================= */
+
+export function calculatePredictions(
+    historicalPrices = [],
+    commodityId = ''
+) {
+    const horizons = [3, 6, 8]
+
+    return horizons
+        .map(horizon =>
+            generatePrediction(
+                historicalPrices,
+                horizon,
+                commodityId
+            )
+        )
+        .filter(Boolean)
 }

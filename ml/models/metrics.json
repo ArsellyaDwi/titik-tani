@@ -1,0 +1,32 @@
+[
+    {
+        "horizon": 3,
+        "samples": 66,
+        "training_samples": 52,
+        "testing_samples": 14,
+        "mae": 193.84214920633698,
+        "rmse": 306.8109827562372,
+        "mape": 0.6033062301685344,
+        "model_path": "ml/models\\model_3.pkl"
+    },
+    {
+        "horizon": 6,
+        "samples": 77,
+        "training_samples": 61,
+        "testing_samples": 16,
+        "mae": 292.74662500002546,
+        "rmse": 448.896925057735,
+        "mape": 0.7349159908419409,
+        "model_path": "ml/models\\model_6.pkl"
+    },
+    {
+        "horizon": 8,
+        "samples": 44,
+        "training_samples": 35,
+        "testing_samples": 9,
+        "mae": 417.06899629624485,
+        "rmse": 527.8103043043741,
+        "mape": 1.2192761079071692,
+        "model_path": "ml/models\\model_8.pkl"
+    }
+]
