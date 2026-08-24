@@ -385,7 +385,7 @@ function DashboardAnalisisContent() {
             <div className="grid grid-cols-1 min-[420px]:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 sm:gap-4">
                 {/* 1. Harga Hari Ini */}
                 <div className="border border-slate-200 rounded-lg p-3.5 sm:p-4 bg-white flex flex-col justify-between min-w-0">
-                    <p className="text-xs text-slate-500">Harga Hari Ini ({kpiData.latestDateLabel || '20 Agu'})</p>
+                    <p className="text-xs text-slate-500">Harga Hari Ini ({ '24 Agu'})</p>
                     <p className="text-base sm:text-lg font-semibold text-slate-800 mt-1 truncate">
                         {currency} {formatRupiah(kpiData.todayPrice)}
                     </p>
@@ -396,7 +396,7 @@ function DashboardAnalisisContent() {
 
                 {/* 2. Harga Kemarin */}
                 <div className="border border-slate-200 rounded-lg p-3.5 sm:p-4 bg-white flex flex-col justify-between min-w-0">
-                    <p className="text-xs text-slate-500">Harga Kemarin ({kpiData.prevDateLabel || '19 Agu'})</p>
+                    <p className="text-xs text-slate-500">Harga Kemarin ({'23 Agu'})</p>
                     <p className="text-base sm:text-lg font-semibold text-slate-800 mt-1 truncate">
                         {currency} {formatRupiah(kpiData.yesterdayPrice)}
                     </p>
